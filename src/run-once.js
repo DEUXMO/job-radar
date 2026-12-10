@@ -1,6 +1,6 @@
 import { annotateJobsWithAI } from './ai-reviewer.js';
 import { config } from './config.js';
-import { runSearch } from './scrapers/index.js';
+import { pickDiverseTopJobs, runSearch } from './scrapers/index.js';
 import { defaultStore } from './store.js';
 import { buildJobKeyboard, escapeHtml, formatJobCard, sendMessage } from './telegram.js';
 
@@ -43,8 +43,16 @@ async function main() {
     }
   }
 
-  const listToReview = dryRun ? result.acceptedMatches : result.newJobs;
-  const toNotify = listToReview.slice(0, config.maxNotificationsPerRun);
+  // Include both newly discovered jobs and any previously queued status='new' jobs
+  // so multi-portal vacancies are never left stranded in the queue.
+  const unnotifiedPool = dryRun
+    ? result.acceptedMatches
+    : defaultStore
+        .load()
+        .jobs.filter((j) => j.status === 'new')
+        .sort((a, b) => b.score - a.score || b.id - a.id);
+
+  const toNotify = pickDiverseTopJobs(unnotifiedPool, config.maxNotificationsPerRun);
 
   if (toNotify.length > 0 && config.geminiApiKey) {
     console.log(`\n✨ Enriqueciendo Top ${Math.min(8, toNotify.length)} con Gemini...`);
@@ -58,7 +66,7 @@ async function main() {
     }
   }
 
-  console.log(`\n🏆 Top ${toNotify.length} coincidencias:`);
+  console.log(`\n🏆 Top ${toNotify.length} coincidencias (balanceadas por portal):`);
   for (const job of toNotify) {
     console.log(
       `  [${job.portal}] (${job.score} pts) ${job.trackEmoji || ''} ${job.trackLabel || ''} | ${job.title} — ${job.company} (${job.location} · ${job.modality})`,
@@ -86,10 +94,12 @@ async function main() {
         }
       }
 
-      const remaining = Math.max(0, result.newJobs.length - notified);
+      const remaining = Math.max(0, unnotifiedPool.length - notified);
+      const portalsSent = [...new Set(toNotify.map((j) => j.portal))].join(', ');
       const summaryLines = [
         `📊 <b>Job Radar — Resumen (${isCi ? 'GitHub Actions' : 'CLI'})</b>`,
         `• Escaneadas: <b>${result.totalScanned}</b> · Nuevas: <b>${result.newJobs.length}</b> · Enviadas: <b>${notified}</b>`,
+        `• Portales en este envío: <b>${escapeHtml(portalsSent)}</b>`,
       ];
       if (remaining > 0) {
         summaryLines.push(`• Guardadas adicionales en historial: <b>${remaining}</b>`);

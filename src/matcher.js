@@ -136,6 +136,24 @@ const RESTRICTED_NON_COLOMBIA_COUNTRIES = [
   'peru',
   'uruguay',
   'ecuador',
+  'california',
+  'texas',
+  'florida',
+  'new york',
+  'illinois',
+  'massachusetts',
+  'virginia',
+  'colorado',
+  'georgia',
+  'ohio',
+  'pennsylvania',
+  'michigan',
+  'arizona',
+  'oregon',
+  'utah',
+  'minnesota',
+  'north carolina',
+  'new jersey',
 ];
 
 const ELIGIBLE_REMOTE_MARKERS = [
@@ -153,7 +171,14 @@ const ELIGIBLE_REMOTE_MARKERS = [
   'remote',
 ];
 
-const COLOMBIA_PORTALS = new Set(['computrabajo', 'elempleo', 'magneto', 'mitrabajo']);
+const COLOMBIA_PORTALS = new Set([
+  'computrabajo',
+  'elempleo',
+  'magneto',
+  'mitrabajo',
+  'talent',
+  'linkedin',
+]);
 
 export function validateLocationEligibility(job, profile = defaultProfile) {
   const locNorm = normalizeText(job.location);

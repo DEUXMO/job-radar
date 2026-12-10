@@ -2,7 +2,7 @@ import { annotateJobsWithAI } from './ai-reviewer.js';
 import { applyToJob } from './applier.js';
 import { closeActiveBrowser } from './browser.js';
 import { config, profile } from './config.js';
-import { runSearch } from './scrapers/index.js';
+import { pickDiverseTopJobs, runSearch } from './scrapers/index.js';
 import { defaultStore } from './store.js';
 import {
   answerCallbackQuery,
@@ -33,7 +33,7 @@ function isAuthorizedChat(chatId) {
 }
 
 async function notifyNewJobs(chatId, jobs) {
-  const toSend = jobs.slice(0, config.maxNotificationsPerRun);
+  const toSend = pickDiverseTopJobs(jobs, config.maxNotificationsPerRun);
   if (toSend.length > 0 && config.geminiApiKey) {
     await annotateJobsWithAI(toSend, 8);
   }

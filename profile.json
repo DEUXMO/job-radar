@@ -265,7 +265,11 @@
     "coordinador de calidad hseq",
     "analista de seguridad fisica",
     "analista de seguridad ocupacional",
-    "seguridad y salud en el trabajo"
+    "seguridad y salud en el trabajo",
+    "programador de mantenimiento",
+    "programador de produccion",
+    "programador de planta",
+    "programador de obra"
   ],
   "noiseKeywords": [
     "seguros",
@@ -349,6 +353,22 @@
       "php",
       "laravel",
       "security"
+    ],
+    "linkedin": [
+      "Analista Funcional",
+      "Analista de Requerimientos",
+      "Business Analyst TI",
+      "Analista QA",
+      "Desarrollador Laravel",
+      "Desarrollador PHP",
+      "Ciberseguridad Junior"
+    ],
+    "talent": [
+      "analista funcional",
+      "analista de requerimientos",
+      "analista qa",
+      "desarrollador laravel",
+      "ciberseguridad"
     ]
   }
 }

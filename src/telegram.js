@@ -94,14 +94,18 @@ export async function sendPhoto(chatId, photoPath, caption = '') {
 }
 
 const PORTAL_LABELS = {
+  linkedin: 'LinkedIn',
   getonbrd: 'Get on Board',
   computrabajo: 'Computrabajo',
   elempleo: 'ElEmpleo',
   magneto: 'Magneto365',
   mitrabajo: 'MiTrabajo.co',
+  talent: 'Talent.com',
   remotive: 'Remotive',
   jobicy: 'Jobicy',
   himalayas: 'Himalayas',
+  remoteok: 'RemoteOK',
+  weworkremotely: 'WeWorkRemotely',
   externo: 'Portal externo',
 };
 

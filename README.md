@@ -12,9 +12,9 @@ Buscador y clasificador automático de vacantes **multi-carril** con alertas por
   - 🧪 **Analista QA / Control de Calidad Funcional (E2E · UAT · SQL)**
   - 💻 **Desarrollador Software / Backend (PHP · Laravel · Livewire · PostgreSQL · Python · Java)**
   - 🛡️ **Analista de Ciberseguridad Junior / SOC Jr**
-- **8 portales en paralelo sin navegador** (rápido y compatible con GitHub Actions gratis):
-  - **Colombia / LATAM:** Get on Board (API), Computrabajo, ElEmpleo, Magneto365, MiTrabajo.co (API).
-  - **Remoto internacional (LATAM / Worldwide):** Remotive (API), Jobicy (API), Himalayas (API).
+- **12 portales en paralelo sin navegador** con **balanceo round-robin** para que ningún portal monopolice tus alertas:
+  - **Colombia / LATAM:** LinkedIn (Jobs Guest API), Get on Board (API), Computrabajo, ElEmpleo, Magneto365, MiTrabajo.co (API), Talent.com.
+  - **Remoto internacional (LATAM / Worldwide):** RemoteOK (API), WeWorkRemotely (RSS), Remotive (API), Jobicy (API), Himalayas (API).
 - **Filtros inteligentes**: descarta ruido no-TI (calidad de alimentos/planta/HSEQ, seguridad física, ventas), descarta roles Senior/Lead/Architect, valida elegibilidad geográfica (Colombia + LATAM + Worldwide) y avisa cuando una oferta exige inglés C1/fluido.
 - **IA opcional gratis (Gemini)**: si agregas `GEMINI_API_KEY`, añade una nota breve de encaje en cada tarjeta de Telegram.
 

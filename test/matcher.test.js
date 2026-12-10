@@ -217,6 +217,8 @@ test('marca advertencia de idioma cuando exige inglés C1/Fluido (perfil B1)', (
   assert.ok(res.languageNote && res.languageNote.includes('B1'));
 });
 
+import { pickDiverseTopJobs } from '../src/scrapers/index.js';
+
 test('helpers de experiencia, antigüedad y resumen funcionan con precisión', () => {
   assert.equal(parsePublishedAgeHours('Hace 3 horas'), 3);
   assert.equal(parsePublishedAgeHours('Ayer'), 24);
@@ -226,4 +228,22 @@ test('helpers de experiencia, antigüedad y resumen funcionan con precisión', (
   assert.equal(parseExperienceYears('6 meses de experiencia'), 0.5);
   const sum = buildShortSummary('Descripción del cargo: Buscamos analista funcional. Trabajará con Scrum y PostgreSQL.', 100);
   assert.ok(sum && sum.startsWith('Buscamos analista funcional.'));
+});
+
+test('pickDiverseTopJobs reparte las alertas entre portales sin que uno monopolice el envío', () => {
+  const jobs = [
+    { id: 1, portal: 'computrabajo', score: 100 },
+    { id: 2, portal: 'computrabajo', score: 99 },
+    { id: 3, portal: 'computrabajo', score: 98 },
+    { id: 4, portal: 'computrabajo', score: 97 },
+    { id: 5, portal: 'linkedin', score: 95 },
+    { id: 6, portal: 'linkedin', score: 90 },
+    { id: 7, portal: 'elempleo', score: 88 },
+    { id: 8, portal: 'getonbrd', score: 85 },
+  ];
+  const picked = pickDiverseTopJobs(jobs, 6);
+  assert.equal(picked.length, 6);
+  const portals = new Set(picked.map((j) => j.portal));
+  assert.equal(portals.size, 4);
+  assert.equal(picked.filter((j) => j.portal === 'computrabajo').length, 2);
 });

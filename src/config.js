@@ -65,14 +65,18 @@ export const config = {
   strictMaxExpYears: parseBool(process.env.STRICT_MAX_EXP_YEARS, false),
   searchIntervalHours: parseFloatOr(process.env.SEARCH_INTERVAL_HOURS, 4),
 
+  enableLinkedin: parseBool(process.env.ENABLE_LINKEDIN, true),
   enableGetonbrd: parseBool(process.env.ENABLE_GETONBRD, true),
   enableComputrabajo: parseBool(process.env.ENABLE_COMPUTRABAJO, true),
   enableElempleo: parseBool(process.env.ENABLE_ELEMPLEO, true),
   enableMagneto: parseBool(process.env.ENABLE_MAGNETO, true),
   enableMitrabajo: parseBool(process.env.ENABLE_MITRABAJO, true),
+  enableTalent: parseBool(process.env.ENABLE_TALENT, true),
   enableRemotive: parseBool(process.env.ENABLE_REMOTIVE, true),
   enableJobicy: parseBool(process.env.ENABLE_JOBICY, true),
   enableHimalayas: parseBool(process.env.ENABLE_HIMALAYAS, true),
+  enableRemoteok: parseBool(process.env.ENABLE_REMOTEOK, true),
+  enableWeworkremotely: parseBool(process.env.ENABLE_WEWORKREMOTELY, true),
 
   browserPath: resolveFromRoot(process.env.BROWSER_PATH, '/usr/bin/google-chrome'),
   browserProfileDir: resolveFromRoot(

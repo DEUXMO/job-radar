@@ -7,9 +7,13 @@ import { scrapeElempleo } from './elempleo.js';
 import { scrapeGetonbrd } from './getonbrd.js';
 import { scrapeHimalayas } from './himalayas.js';
 import { scrapeJobicy } from './jobicy.js';
+import { scrapeLinkedIn } from './linkedin.js';
 import { scrapeMagneto } from './magneto.js';
 import { scrapeMitrabajo } from './mitrabajo.js';
+import { scrapeRemoteOK } from './remoteok.js';
 import { scrapeRemotive } from './remotive.js';
+import { scrapeTalent } from './talent.js';
+import { scrapeWeWorkRemotely } from './weworkremotely.js';
 
 async function mapWithConcurrency(items, concurrency, worker) {
   const results = new Array(items.length);
@@ -28,8 +32,49 @@ async function mapWithConcurrency(items, concurrency, worker) {
 }
 
 /**
- * Runs all enabled HTTP/API scrapers in parallel, evaluates against the multi-track profile,
- * enriches top candidates with controlled concurrency, and persists unseen matches.
+ * Selects up to `limit` jobs using round-robin across portals so no single
+ * high-volume portal (e.g. Computrabajo) monopolizes enrichment or Telegram alerts.
+ * Input jobs should already be sorted by descending priority/score.
+ */
+export function pickDiverseTopJobs(jobs, limit) {
+  if (!Array.isArray(jobs) || jobs.length <= 1 || limit <= 0) {
+    return (jobs || []).slice(0, Math.max(0, limit));
+  }
+
+  const queues = new Map();
+  for (const job of jobs) {
+    const key = job.portal || 'unknown';
+    if (!queues.has(key)) queues.set(key, []);
+    queues.get(key).push(job);
+  }
+
+  // Order portal buckets by their highest-scoring job first
+  const portalOrder = [...queues.keys()].sort((a, b) => {
+    const topA = queues.get(a)[0]?.score ?? 0;
+    const topB = queues.get(b)[0]?.score ?? 0;
+    return topB - topA;
+  });
+
+  const picked = [];
+  while (picked.length < limit) {
+    let addedInRound = false;
+    for (const portal of portalOrder) {
+      if (picked.length >= limit) break;
+      const q = queues.get(portal);
+      if (q.length > 0) {
+        picked.push(q.shift());
+        addedInRound = true;
+      }
+    }
+    if (!addedInRound) break;
+  }
+
+  return picked;
+}
+
+/**
+ * Runs all 12 enabled HTTP/API scrapers in parallel, evaluates against the multi-track profile,
+ * enriches a portal-balanced top set with controlled concurrency, and persists unseen matches.
  */
 export async function runSearch({ dryRun = false, store = defaultStore } = {}) {
   const startedAt = new Date().toISOString();
@@ -38,14 +83,18 @@ export async function runSearch({ dryRun = false, store = defaultStore } = {}) {
   const byPortal = {};
 
   const tasks = [];
+  if (config.enableLinkedin) tasks.push(['linkedin', scrapeLinkedIn]);
   if (config.enableGetonbrd) tasks.push(['getonbrd', scrapeGetonbrd]);
   if (config.enableComputrabajo) tasks.push(['computrabajo', scrapeComputrabajo]);
   if (config.enableElempleo) tasks.push(['elempleo', scrapeElempleo]);
   if (config.enableMagneto) tasks.push(['magneto', scrapeMagneto]);
   if (config.enableMitrabajo) tasks.push(['mitrabajo', scrapeMitrabajo]);
+  if (config.enableTalent) tasks.push(['talent', scrapeTalent]);
   if (config.enableRemotive) tasks.push(['remotive', scrapeRemotive]);
   if (config.enableJobicy) tasks.push(['jobicy', scrapeJobicy]);
   if (config.enableHimalayas) tasks.push(['himalayas', scrapeHimalayas]);
+  if (config.enableRemoteok) tasks.push(['remoteok', scrapeRemoteOK]);
+  if (config.enableWeworkremotely) tasks.push(['weworkremotely', scrapeWeWorkRemotely]);
 
   const settled = await Promise.allSettled(
     tasks.map(async ([name, fn]) => {
@@ -68,7 +117,6 @@ export async function runSearch({ dryRun = false, store = defaultStore } = {}) {
     }
   }
 
-  // Deduplicate across queries within the run
   const deduped = new Map();
   for (const job of rawJobs) {
     const key = `${job.portal}:${job.external_id}`;
@@ -102,12 +150,11 @@ export async function runSearch({ dryRun = false, store = defaultStore } = {}) {
     });
   }
 
-  // Sort before enrichment and cap enrichment to top 35 unseen candidates to keep CI fast
   accepted.sort((a, b) => b.score - a.score);
 
-  const candidatesToEnrich = accepted
-    .filter((m) => dryRun || !store.getJobByExternalId(m.portal, m.external_id))
-    .slice(0, 35);
+  const unseen = accepted.filter((m) => dryRun || !store.getJobByExternalId(m.portal, m.external_id));
+  // Balance across portals before detail enrichment so every portal gets enriched fairly
+  const candidatesToEnrich = pickDiverseTopJobs(unseen, 50);
 
   await mapWithConcurrency(candidatesToEnrich, 4, async (match) => {
     const details = await enrichJobDetails(match);

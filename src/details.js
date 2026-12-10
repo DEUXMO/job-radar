@@ -24,16 +24,16 @@ export function extractApplicantsCount(text) {
   if (!norm) return null;
 
   let m = norm.match(
-    /(?:mas de|more than|>|\+)\s*(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|applicants?)/,
+    /(?:mas de|more than|>|\+)\s*(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|solicitantes?|applicants?)/,
   );
   if (m) return Number.parseInt(m[1], 10) + 1;
 
   m = norm.match(
-    /(?:menos de|fewer than|less than|<)\s*(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|applicants?)/,
+    /(?:menos de|fewer than|less than|<|primeros?|first)\s*(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|solicitantes?|applicants?)/,
   );
   if (m) return Math.max(0, Number.parseInt(m[1], 10) - 1);
 
-  m = norm.match(/(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|applicants?)/);
+  m = norm.match(/(\d+)\s*(?:postulantes?|candidatos?|inscritos?|aplicantes?|solicitantes?|applicants?)/);
   if (m) return Number.parseInt(m[1], 10);
 
   return null;
@@ -334,8 +334,38 @@ async function fetchMagnetoDetails(job) {
   };
 }
 
+async function fetchLinkedInDetails(job) {
+  const detailUrl = `https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/${encodeURIComponent(job.external_id)}`;
+  const res = await fetch(detailUrl, { headers: HEADERS, signal: AbortSignal.timeout(12000) });
+  if (!res.ok) {
+    return {
+      summary: job.summary || null,
+      experience: job.experience || null,
+      applicantsCount: job.applicantsCount ?? null,
+      educationFit: { ok: true, reason: null },
+      fullText: job.snippet || '',
+    };
+  }
+
+  const html = await res.text();
+  const $ = cheerio.load(html);
+  const descEl = $('.show-more-less-html__markup').first().clone();
+  descEl.find('br, li, p').after(' ');
+  const descText = cleanText(descEl.text());
+  const appsText = cleanText($('.num-applicants__caption, .topcard__flavor--metadata').text());
+
+  return {
+    summary: buildShortSummary(descText),
+    experience: extractExperienceFromText(descText),
+    applicantsCount: job.applicantsCount ?? extractApplicantsCount(appsText),
+    educationFit: checkEducationFit(descText),
+    fullText: descText,
+  };
+}
+
 export async function enrichJobDetails(job) {
   try {
+    if (job.portal === 'linkedin') return await fetchLinkedInDetails(job);
     if (job.portal === 'computrabajo') return await fetchComputrabajoDetails(job);
     if (job.portal === 'elempleo') return await fetchElempleoDetails(job);
     if (job.portal === 'magneto') return await fetchMagnetoDetails(job);
