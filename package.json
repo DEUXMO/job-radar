@@ -1,0 +1,24 @@
+{
+  "name": "job-radar",
+  "version": "1.0.0",
+  "description": "Personal multi-track job hunter with Telegram alerts, GitHub Actions automation, application tracker, and optional human-in-the-loop Playwright apply.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "scan": "node src/run-once.js",
+    "scan:dry": "node src/run-once.js --dry-run",
+    "bot": "node src/bot.js",
+    "login": "node src/cli-login.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7"
+  },
+  "optionalDependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

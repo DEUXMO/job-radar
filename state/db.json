@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "nextJobId": 1,
+  "nextAppId": 1,
+  "nextRunId": 1,
+  "jobs": [],
+  "applications": [],
+  "runs": [],
+  "kv": {}
+}

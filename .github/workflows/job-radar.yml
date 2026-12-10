@@ -1,0 +1,63 @@
+name: Job Radar
+
+on:
+  schedule:
+    # Ejecuta cada 4 horas (UTC)
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Solo prueba (sin enviar a Telegram ni guardar estado)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-radar-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Instalar dependencias (sin Playwright para máxima velocidad)
+        run: npm install --omit=optional
+
+      - name: Ejecutar Job Radar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MIN_MATCH_SCORE: ${{ vars.MIN_MATCH_SCORE || '35' }}
+          MAX_NOTIFICATIONS_PER_RUN: ${{ vars.MAX_NOTIFICATIONS_PER_RUN || '12' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            npm run scan:dry
+          else
+            npm run scan
+          fi
+
+      - name: Guardar estado (evitar duplicados en futuras corridas)
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/db.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(state): actualizar ofertas escaneadas"
+            git push
+          else
+            echo "Sin cambios en state/db.json"
+          fi
