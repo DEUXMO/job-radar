@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 136,
+  "nextJobId": 140,
   "nextAppId": 1,
-  "nextRunId": 6,
+  "nextRunId": 7,
   "jobs": [
     {
       "id": 1,
@@ -559,11 +559,11 @@
         "analista de calidad funcional",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 67,
       "createdAt": "2026-12-10T11:57:08.495Z",
-      "updatedAt": "2026-12-10T11:57:08.495Z"
+      "updatedAt": "2026-12-13T08:27:10.926Z"
     },
     {
       "id": 18,
@@ -687,11 +687,11 @@
         "analista funcional",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 72,
       "createdAt": "2026-12-10T11:57:08.497Z",
-      "updatedAt": "2026-12-10T11:57:08.497Z"
+      "updatedAt": "2026-12-13T08:27:13.902Z"
     },
     {
       "id": 22,
@@ -783,11 +783,11 @@
         "business analyst",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 77,
       "createdAt": "2026-12-10T11:57:08.498Z",
-      "updatedAt": "2026-12-10T11:57:08.498Z"
+      "updatedAt": "2026-12-13T08:27:16.924Z"
     },
     {
       "id": 25,
@@ -1500,11 +1500,11 @@
         "analista funcional",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 74,
       "createdAt": "2026-12-10T23:59:17.977Z",
-      "updatedAt": "2026-12-10T23:59:17.977Z"
+      "updatedAt": "2026-12-13T08:27:15.079Z"
     },
     {
       "id": 47,
@@ -1532,11 +1532,11 @@
         "analista qa",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 69,
       "createdAt": "2026-12-10T23:59:17.978Z",
-      "updatedAt": "2026-12-10T23:59:17.978Z"
+      "updatedAt": "2026-12-13T08:27:12.110Z"
     },
     {
       "id": 48,
@@ -1916,11 +1916,11 @@
       "matchedKeywords": [
         "analista funcional"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 76,
       "createdAt": "2026-12-10T23:59:17.984Z",
-      "updatedAt": "2026-12-10T23:59:17.984Z"
+      "updatedAt": "2026-12-13T08:27:16.337Z"
     },
     {
       "id": 60,
@@ -1947,11 +1947,11 @@
       "matchedKeywords": [
         "analista funcional"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 71,
       "createdAt": "2026-12-10T23:59:17.985Z",
-      "updatedAt": "2026-12-10T23:59:17.985Z"
+      "updatedAt": "2026-12-13T08:27:13.310Z"
     },
     {
       "id": 61,
@@ -3995,11 +3995,11 @@
         "analista de ciberseguridad",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 70,
       "createdAt": "2026-12-12T19:25:31.767Z",
-      "updatedAt": "2026-12-12T19:25:31.767Z"
+      "updatedAt": "2026-12-13T08:27:12.721Z"
     },
     {
       "id": 125,
@@ -4027,11 +4027,11 @@
         "backend developer",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 75,
       "createdAt": "2026-12-12T19:25:31.769Z",
-      "updatedAt": "2026-12-12T19:25:31.769Z"
+      "updatedAt": "2026-12-13T08:27:15.744Z"
     },
     {
       "id": 126,
@@ -4352,6 +4352,134 @@
       "telegramMessageId": null,
       "createdAt": "2026-12-12T19:25:31.781Z",
       "updatedAt": "2026-12-12T19:25:31.781Z"
+    },
+    {
+      "id": 136,
+      "portal": "jobicy",
+      "external_id": "150364",
+      "title": "Software Engineer - Python - Container Images",
+      "company": "Canonical",
+      "location": "APAC, EMEA, LATAM, Canada, USA",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 5 horas",
+      "ageHours": 5,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets.",
+      "aiNote": null,
+      "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+      "score": 77,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "python",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 68,
+      "createdAt": "2026-12-13T08:27:10.466Z",
+      "updatedAt": "2026-12-13T08:27:11.516Z"
+    },
+    {
+      "id": 137,
+      "portal": "jobicy",
+      "external_id": "161675",
+      "title": "Junior Ubuntu Software Engineer",
+      "company": "Canonical",
+      "location": "EMEA, LATAM, Canada, USA",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 5 horas",
+      "ageHours": 4.9,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets.",
+      "aiNote": null,
+      "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+      "score": 74,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 73,
+      "createdAt": "2026-12-13T08:27:10.467Z",
+      "updatedAt": "2026-12-13T08:27:14.492Z"
+    },
+    {
+      "id": 138,
+      "portal": "jobicy",
+      "external_id": "150360",
+      "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+      "company": "Canonical",
+      "location": "APAC, LATAM, Canada, China, USA",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 5 horas",
+      "ageHours": 5,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Software has moved to play a central role in network technology.",
+      "aiNote": null,
+      "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
+      "score": 66,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 78,
+      "createdAt": "2026-12-13T08:27:10.469Z",
+      "updatedAt": "2026-12-13T08:27:17.514Z"
+    },
+    {
+      "id": 139,
+      "portal": "talent",
+      "external_id": "649023340910417595",
+      "title": "Desarrollador OutSystems",
+      "company": "Linexperts Consultoría Empresarial",
+      "location": "Bogotá, Bogota D.C., Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 5 días",
+      "ageHours": 135.2,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Estamos en búsqueda de talento! | Desarrollador(a) OutSystems En Linexperts y Sysman queremos sumar a nuestro equipo un(a) profesional apasionado(a) por la tecnología, el desarrollo de software y...",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=649023340910417595",
+      "score": 51,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-13T08:27:10.471Z",
+      "updatedAt": "2026-12-13T08:27:10.471Z"
     }
   ],
   "applications": [],
@@ -4402,6 +4530,23 @@
       "newSaved": 16,
       "notified": 12,
       "warnings": []
+    },
+    {
+      "id": 6,
+      "startedAt": "2026-12-13T08:26:50.517Z",
+      "finishedAt": "2026-12-13T08:27:18.103Z",
+      "totalScanned": 929,
+      "newSaved": 4,
+      "notified": 12,
+      "warnings": [
+        "Get on Board HTTP 403 en \"qa\"",
+        "Get on Board HTTP 403 en \"business analyst\"",
+        "Get on Board HTTP 403 en \"analista funcional\"",
+        "Get on Board HTTP 403 en \"laravel\"",
+        "Get on Board HTTP 403 en \"php\"",
+        "Get on Board HTTP 403 en \"backend\"",
+        "Get on Board HTTP 403 en \"cybersecurity\""
+      ]
     }
   ],
   "kv": {}
