@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 229,
+  "nextJobId": 233,
   "nextAppId": 1,
-  "nextRunId": 13,
+  "nextRunId": 14,
   "jobs": [
     {
       "id": 1,
@@ -2104,11 +2104,11 @@
       "matchedKeywords": [
         "analista funcional"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 165,
       "createdAt": "2026-12-10T23:59:17.988Z",
-      "updatedAt": "2026-12-10T23:59:17.988Z"
+      "updatedAt": "2026-12-17T14:58:24.111Z"
     },
     {
       "id": 66,
@@ -2135,11 +2135,11 @@
       "matchedKeywords": [
         "analista qa"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 161,
       "createdAt": "2026-12-10T23:59:17.989Z",
-      "updatedAt": "2026-12-10T23:59:17.989Z"
+      "updatedAt": "2026-12-17T14:58:21.656Z"
     },
     {
       "id": 67,
@@ -3675,11 +3675,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 166,
       "createdAt": "2026-12-12T01:20:32.268Z",
-      "updatedAt": "2026-12-12T01:20:32.268Z"
+      "updatedAt": "2026-12-17T14:58:24.727Z"
     },
     {
       "id": 115,
@@ -4316,11 +4316,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 169,
       "createdAt": "2026-12-12T19:25:31.780Z",
-      "updatedAt": "2026-12-12T19:25:31.780Z"
+      "updatedAt": "2026-12-17T14:58:26.576Z"
     },
     {
       "id": 135,
@@ -4644,11 +4644,11 @@
         "analista qa",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 167,
       "createdAt": "2026-12-14T03:34:56.678Z",
-      "updatedAt": "2026-12-14T03:34:56.678Z"
+      "updatedAt": "2026-12-17T14:58:25.347Z"
     },
     {
       "id": 145,
@@ -5527,11 +5527,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 168,
       "createdAt": "2026-12-14T20:36:46.937Z",
-      "updatedAt": "2026-12-14T20:36:46.937Z"
+      "updatedAt": "2026-12-17T14:58:25.963Z"
     },
     {
       "id": 172,
@@ -5624,11 +5624,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 164,
       "createdAt": "2026-12-14T20:36:46.946Z",
-      "updatedAt": "2026-12-14T20:36:46.946Z"
+      "updatedAt": "2026-12-17T14:58:23.500Z"
     },
     {
       "id": 175,
@@ -6025,11 +6025,11 @@
         "soc",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 162,
       "createdAt": "2026-12-15T19:07:09.684Z",
-      "updatedAt": "2026-12-15T19:07:09.684Z"
+      "updatedAt": "2026-12-17T14:58:22.273Z"
     },
     {
       "id": 187,
@@ -6090,11 +6090,11 @@
         "analista de negocios",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 163,
       "createdAt": "2026-12-15T19:07:09.686Z",
-      "updatedAt": "2026-12-15T19:07:09.686Z"
+      "updatedAt": "2026-12-17T14:58:22.887Z"
     },
     {
       "id": 189,
@@ -6517,11 +6517,11 @@
         "cybersecurity analyst",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 160,
       "createdAt": "2026-12-16T09:10:39.924Z",
-      "updatedAt": "2026-12-16T09:10:39.924Z"
+      "updatedAt": "2026-12-17T14:58:21.043Z"
     },
     {
       "id": 202,
@@ -7391,6 +7391,138 @@
       "telegramMessageId": null,
       "createdAt": "2026-12-17T05:20:28.786Z",
       "updatedAt": "2026-12-17T05:20:28.786Z"
+    },
+    {
+      "id": 229,
+      "portal": "computrabajo",
+      "external_id": "3D6CCC88D7AF9E5761373E686DCF3405",
+      "title": "Programador de Salas de Cirugía",
+      "company": "Adecco Colombia S.A.",
+      "location": "Bogotá, D.C., Bogotá, D.C.",
+      "modality": "Presencial / por definir",
+      "salary": "$ 2.029.000,00 (Mensual)",
+      "publishedText": "Hace 1 hora",
+      "ageHours": 1,
+      "applicantsCount": null,
+      "experience": "1 año de experiencia",
+      "summary": "Cargo: Administrador(a) de Salas de Cirugía Bogotá Contrato a término indefinido Salario: $2.029.000 Horario: lunes a viernes horarios rotativos (no noches) sábados y domingos 7:00am a 5:00pm Estamos en búsqueda de un(a) Tecnólogo(a) en…",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-de-salas-de-cirugia-sector-salud-sur-de-bogota-en-bogota-dc-3D6CCC88D7AF9E5761373E686DCF3405",
+      "score": 89,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "programador",
+        "<24h",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 158,
+      "createdAt": "2026-12-17T14:58:19.238Z",
+      "updatedAt": "2026-12-17T14:58:19.809Z"
+    },
+    {
+      "id": 230,
+      "portal": "talent",
+      "external_id": "648508009959787597",
+      "title": "Analista QA & Automatización Web/Móvil",
+      "company": "Epik Asociados S.A.S.",
+      "location": "Bogotá, Bogota D.C., Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 2 horas",
+      "ageHours": 2.1,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Analista QA para garantizar la calidad funcional, técnica y operativa de soluciones digitales en Colombia. Se encarga de planificar, ejecutar y automatizar pruebas, asegurando que cada desarrollo c...",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=648508009959787597",
+      "score": 77,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista qa",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 159,
+      "createdAt": "2026-12-17T14:58:19.245Z",
+      "updatedAt": "2026-12-17T14:58:20.428Z"
+    },
+    {
+      "id": 231,
+      "portal": "talent",
+      "external_id": "640376821179811025",
+      "title": "Analista Técnico Funcional",
+      "company": "CONEXIONHR",
+      "location": "Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 6 horas",
+      "ageHours": 6.6,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Buscamos un/a Analista Técnico Funcional / Business Analyst Semi Senior para liderar el relevamiento de procesos con clientes, documentar requerimientos con estándares profesionales (BPMN 2.",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=640376821179811025",
+      "score": 70,
+      "trackId": "functional_ba",
+      "trackLabel": "Analista Funcional / BA",
+      "trackEmoji": "🎯",
+      "cvHint": "CV Analista de Requerimientos / Funcional",
+      "languageNote": null,
+      "matchedKeywords": [
+        "business analyst",
+        "bpmn",
+        "requerimientos",
+        "<24h"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T14:58:19.247Z",
+      "updatedAt": "2026-12-17T14:58:19.247Z"
+    },
+    {
+      "id": 232,
+      "portal": "talent",
+      "external_id": "650843163055494161",
+      "title": "Analista de implementación QA",
+      "company": "IQ Outsourcing",
+      "location": "Bogotá, Bogota D.C., Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 2 horas",
+      "ageHours": 2.1,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Analista QA APIs y Backend Palabras clave: Analista QA Analista de Calidad de Software QA Analyst Pruebas de Backend APIs RESTful RabbitMQ Docker SQL CI/CD Pruebas automatizadas Se requiere Analis...",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=650843163055494161",
+      "score": 64,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista qa",
+        "sql",
+        "<24h"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T14:58:19.248Z",
+      "updatedAt": "2026-12-17T14:58:19.248Z"
     }
   ],
   "applications": [],
@@ -7526,6 +7658,17 @@
       "newSaved": 8,
       "notified": 12,
       "warnings": []
+    },
+    {
+      "id": 13,
+      "startedAt": "2026-12-17T14:57:46.021Z",
+      "finishedAt": "2026-12-17T14:58:27.188Z",
+      "totalScanned": 949,
+      "newSaved": 4,
+      "notified": 12,
+      "warnings": [
+        "Get on Board error (\"cybersecurity\"): The operation was aborted due to timeout"
+      ]
     }
   ],
   "kv": {}
