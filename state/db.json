@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 221,
+  "nextJobId": 229,
   "nextAppId": 1,
-  "nextRunId": 12,
+  "nextRunId": 13,
   "jobs": [
     {
       "id": 1,
@@ -948,11 +948,11 @@
         "analista de ciberseguridad",
         "soc"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 156,
       "createdAt": "2026-12-10T11:57:08.500Z",
-      "updatedAt": "2026-12-10T11:57:08.500Z"
+      "updatedAt": "2026-12-17T05:20:36.321Z"
     },
     {
       "id": 30,
@@ -1338,11 +1338,11 @@
         "requerimientos",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 152,
       "createdAt": "2026-12-10T23:59:17.975Z",
-      "updatedAt": "2026-12-10T23:59:17.975Z"
+      "updatedAt": "2026-12-17T05:20:33.937Z"
     },
     {
       "id": 42,
@@ -5233,11 +5233,11 @@
         "<24h",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 153,
       "createdAt": "2026-12-14T20:36:46.925Z",
-      "updatedAt": "2026-12-14T20:36:46.925Z"
+      "updatedAt": "2026-12-17T05:20:34.542Z"
     },
     {
       "id": 163,
@@ -5463,11 +5463,11 @@
         "software engineer",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 151,
       "createdAt": "2026-12-14T20:36:46.934Z",
-      "updatedAt": "2026-12-14T20:36:46.934Z"
+      "updatedAt": "2026-12-17T05:20:33.343Z"
     },
     {
       "id": 170,
@@ -5559,11 +5559,11 @@
         "programador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 148,
       "createdAt": "2026-12-14T20:36:46.938Z",
-      "updatedAt": "2026-12-14T20:36:46.938Z"
+      "updatedAt": "2026-12-17T05:20:31.534Z"
     },
     {
       "id": 173,
@@ -6743,11 +6743,11 @@
         "requerimientos",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 146,
       "createdAt": "2026-12-16T20:55:46.441Z",
-      "updatedAt": "2026-12-16T20:55:46.441Z"
+      "updatedAt": "2026-12-17T05:20:30.354Z"
     },
     {
       "id": 209,
@@ -6841,11 +6841,11 @@
         "analista qa",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 150,
       "createdAt": "2026-12-16T20:55:46.446Z",
-      "updatedAt": "2026-12-16T20:55:46.446Z"
+      "updatedAt": "2026-12-17T05:20:32.732Z"
     },
     {
       "id": 212,
@@ -6873,11 +6873,11 @@
         "analista qa",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 154,
       "createdAt": "2026-12-16T20:55:46.447Z",
-      "updatedAt": "2026-12-16T20:55:46.447Z"
+      "updatedAt": "2026-12-17T05:20:35.144Z"
     },
     {
       "id": 213,
@@ -7098,11 +7098,11 @@
         "analista de ciberseguridad",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 155,
       "createdAt": "2026-12-16T20:55:46.459Z",
-      "updatedAt": "2026-12-16T20:55:46.459Z"
+      "updatedAt": "2026-12-17T05:20:35.731Z"
     },
     {
       "id": 220,
@@ -7134,6 +7134,263 @@
       "telegramMessageId": null,
       "createdAt": "2026-12-16T20:55:46.461Z",
       "updatedAt": "2026-12-16T20:55:46.461Z"
+    },
+    {
+      "id": 221,
+      "portal": "computrabajo",
+      "external_id": "839FB42C33A5E80061373E686DCF3405",
+      "title": "Desarrollador Jr IA",
+      "company": "Gi Group Colombia",
+      "location": "Bogotá, D.C., Bogotá, D.C.",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 1 hora",
+      "ageHours": 1,
+      "applicantsCount": null,
+      "experience": "1 año de experiencia",
+      "summary": "Cargo: JUNIOR AI DEVELOPER (I+D) Mision Diseñar, prototipar e integrar capacidades de Inteligencia Artificial en el portafolio de productos.",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-jr-ia-en-bogota-dc-839FB42C33A5E80061373E686DCF3405",
+      "score": 97,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador",
+        "<24h",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 145,
+      "createdAt": "2026-12-17T05:20:28.774Z",
+      "updatedAt": "2026-12-17T05:20:29.757Z"
+    },
+    {
+      "id": 222,
+      "portal": "computrabajo",
+      "external_id": "2146D7E1293D70DB61373E686DCF3405",
+      "title": "Analista de seguridad de la información",
+      "company": "PAGOS AUTOMATICOS DE COLOMBIA",
+      "location": "Bogotá, D.C., Bogotá, D.C.",
+      "modality": "Presencial / por definir",
+      "salary": "$ 4.000.000,00 (Mensual)",
+      "publishedText": "Hace 7 horas",
+      "ageHours": 7,
+      "applicantsCount": null,
+      "experience": "2 años de experiencia",
+      "summary": "¡TRABAJA CON GOPASS! BUSCAMOS ANALISTAS DE SEGURIDAD DE LA INFORMACIÓN BOGOTÁ ¡2 VACANTES DISPONIBLES! ¿Te apasiona la ciberseguridad, el hacking ético y la identificación de vulnerabilidades?",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-seguridad-de-la-informacion-en-bogota-dc-2146D7E1293D70DB61373E686DCF3405",
+      "score": 87,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "seguridad de la informacion",
+        "analista de seguridad de la informacion",
+        "<24h",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 149,
+      "createdAt": "2026-12-17T05:20:28.776Z",
+      "updatedAt": "2026-12-17T05:20:32.141Z"
+    },
+    {
+      "id": 223,
+      "portal": "linkedin",
+      "external_id": "4503414959",
+      "title": "QA Analyst",
+      "company": "CGI",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 30 minutos",
+      "ageHours": 5.3,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/qa-analyst-at-cgi-4503414959",
+      "score": 77,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "qa analyst",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 147,
+      "createdAt": "2026-12-17T05:20:28.778Z",
+      "updatedAt": "2026-12-17T05:20:30.947Z"
+    },
+    {
+      "id": 224,
+      "portal": "computrabajo",
+      "external_id": "E6FFE87B5819378A61373E686DCF3405",
+      "title": "Ingeniero de sistemas y/o ingeniero de datos Migración y ETL",
+      "company": "Tiempos SAS",
+      "location": "Medellín, Antioquia",
+      "modality": "Presencial / por definir",
+      "salary": "$ 4.500.000,00 (Mensual)",
+      "publishedText": "Hace 7 horas",
+      "ageHours": 7,
+      "applicantsCount": null,
+      "experience": "3 años de experiencia",
+      "summary": "Analista de Datos Senior Migración y ETL Descripción de la oferta: Importante IPS del sector privado se encuentra en búsqueda de un/a Analista de Datos Senior con criterio técnico, autonomía y capacidad resolutiva para liderar los…",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-sistemas-yo-ingeniero-de-datos-migracion-y-etl-analista-de-datos-senior-migracion-y-etl-en-medellin-E6FFE87B5819378A61373E686DCF3405",
+      "score": 71,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "ingeniero de sistemas",
+        "<24h"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T05:20:28.780Z",
+      "updatedAt": "2026-12-17T05:20:28.780Z"
+    },
+    {
+      "id": 225,
+      "portal": "talent",
+      "external_id": "650556165900080145",
+      "title": "Analista de Requerimientos/ Ciudad Pereira",
+      "company": "CONFIDENTIAL",
+      "location": "Pereira, Risaralda Department, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 1 día",
+      "ageHours": 43.8,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Estamos buscando Analista de Requerimientos! En LinkTIC buscamos un profesional con habilidades de análisis, comunicación y organización, apasionado por comprender las necesidades del negocio y con...",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=650556165900080145",
+      "score": 71,
+      "trackId": "functional_ba",
+      "trackLabel": "Analista Funcional / BA",
+      "trackEmoji": "🎯",
+      "cvHint": "CV Analista de Requerimientos / Funcional",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista de requerimientos",
+        "requerimientos"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T05:20:28.781Z",
+      "updatedAt": "2026-12-17T05:20:28.781Z"
+    },
+    {
+      "id": 226,
+      "portal": "linkedin",
+      "external_id": "4502183925",
+      "title": "Analista de Pruebas Móviles - Colombia",
+      "company": "Choucair Testing S.A.",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 6 horas",
+      "ageHours": 29.3,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/analista-de-pruebas-m%C3%B3viles-colombia-at-choucair-testing-s-a-4502183925",
+      "score": 65,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista de pruebas"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T05:20:28.783Z",
+      "updatedAt": "2026-12-17T05:20:28.783Z"
+    },
+    {
+      "id": 227,
+      "portal": "linkedin",
+      "external_id": "4503215169",
+      "title": "PHP Developer - Remote Work",
+      "company": "INDI Staffing Services",
+      "location": "Colombia",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 14 horas",
+      "ageHours": 29.3,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/php-developer-remote-work-at-indi-staffing-services-4503215169",
+      "score": 65,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "php developer",
+        "php"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T05:20:28.785Z",
+      "updatedAt": "2026-12-17T05:20:28.785Z"
+    },
+    {
+      "id": 228,
+      "portal": "linkedin",
+      "external_id": "4503253716",
+      "title": "Analista de Ciberseguridad",
+      "company": "E-GLOBAL S.A.",
+      "location": "Medellín, Antioquia, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 9 horas",
+      "ageHours": 29.3,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/analista-de-ciberseguridad-at-e-global-s-a-4503253716",
+      "score": 57,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista de ciberseguridad"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-17T05:20:28.786Z",
+      "updatedAt": "2026-12-17T05:20:28.786Z"
     }
   ],
   "applications": [],
@@ -7258,6 +7515,15 @@
       "finishedAt": "2026-12-16T20:55:54.968Z",
       "totalScanned": 935,
       "newSaved": 14,
+      "notified": 12,
+      "warnings": []
+    },
+    {
+      "id": 12,
+      "startedAt": "2026-12-17T05:20:11.168Z",
+      "finishedAt": "2026-12-17T05:20:36.906Z",
+      "totalScanned": 947,
+      "newSaved": 8,
       "notified": 12,
       "warnings": []
     }
