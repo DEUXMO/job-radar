@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 233,
+  "nextJobId": 236,
   "nextAppId": 1,
-  "nextRunId": 14,
+  "nextRunId": 15,
   "jobs": [
     {
       "id": 1,
@@ -1273,11 +1273,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 179,
       "createdAt": "2026-12-10T23:59:17.969Z",
-      "updatedAt": "2026-12-10T23:59:17.969Z"
+      "updatedAt": "2026-12-17T20:26:10.689Z"
     },
     {
       "id": 40,
@@ -2923,11 +2923,11 @@
         "ingeniero de sistemas",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 178,
       "createdAt": "2026-12-11T05:37:44.612Z",
-      "updatedAt": "2026-12-11T05:37:44.612Z"
+      "updatedAt": "2026-12-17T20:26:10.067Z"
     },
     {
       "id": 92,
@@ -4285,11 +4285,11 @@
         "desarrollador fullstack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 174,
       "createdAt": "2026-12-12T19:25:31.779Z",
-      "updatedAt": "2026-12-12T19:25:31.779Z"
+      "updatedAt": "2026-12-17T20:26:07.633Z"
     },
     {
       "id": 134,
@@ -4869,11 +4869,11 @@
         "analista qa",
         "pruebas funcionales"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 172,
       "createdAt": "2026-12-14T03:34:56.686Z",
-      "updatedAt": "2026-12-14T03:34:56.686Z"
+      "updatedAt": "2026-12-17T20:26:06.383Z"
     },
     {
       "id": 152,
@@ -5592,11 +5592,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 182,
       "createdAt": "2026-12-14T20:36:46.940Z",
-      "updatedAt": "2026-12-14T20:36:46.940Z"
+      "updatedAt": "2026-12-17T20:26:12.494Z"
     },
     {
       "id": 174,
@@ -7034,11 +7034,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 180,
       "createdAt": "2026-12-16T20:55:46.456Z",
-      "updatedAt": "2026-12-16T20:55:46.456Z"
+      "updatedAt": "2026-12-17T20:26:11.286Z"
     },
     {
       "id": 218,
@@ -7292,11 +7292,11 @@
         "analista de requerimientos",
         "requerimientos"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 176,
       "createdAt": "2026-12-17T05:20:28.781Z",
-      "updatedAt": "2026-12-17T05:20:28.781Z"
+      "updatedAt": "2026-12-17T20:26:08.854Z"
     },
     {
       "id": 226,
@@ -7323,11 +7323,11 @@
       "matchedKeywords": [
         "analista de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 181,
       "createdAt": "2026-12-17T05:20:28.783Z",
-      "updatedAt": "2026-12-17T05:20:28.783Z"
+      "updatedAt": "2026-12-17T20:26:11.894Z"
     },
     {
       "id": 227,
@@ -7355,11 +7355,11 @@
         "php developer",
         "php"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 177,
       "createdAt": "2026-12-17T05:20:28.785Z",
-      "updatedAt": "2026-12-17T05:20:28.785Z"
+      "updatedAt": "2026-12-17T20:26:09.470Z"
     },
     {
       "id": 228,
@@ -7523,6 +7523,105 @@
       "telegramMessageId": null,
       "createdAt": "2026-12-17T14:58:19.248Z",
       "updatedAt": "2026-12-17T14:58:19.248Z"
+    },
+    {
+      "id": 233,
+      "portal": "computrabajo",
+      "external_id": "61EF69A83E24E4AA61373E686DCF3405",
+      "title": "Desarrollador Laravel + Google Ads",
+      "company": "DIEZ EQUIS S.A",
+      "location": "Itagüí, Antioquia",
+      "modality": "Remoto",
+      "salary": "$ 3.000.000,00 (Mensual)",
+      "publishedText": "Hace 3 horas",
+      "ageHours": 3,
+      "applicantsCount": null,
+      "experience": "1 año de experiencia",
+      "summary": "En DIEZ EQUIS S.A.S., Buscamos una persona que combine desarrollo web y marketing digital para mantener y hacer crecer nuestra plataforma B2B y las campañas que atraen nuevos clientes: restaurantes, hoteles, clubes, panaderías e…",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-laravel-google-ads-en-itagui-61EF69A83E24E4AA61373E686DCF3405",
+      "score": 95,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador laravel",
+        "desarrollador",
+        "laravel",
+        "<24h",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 171,
+      "createdAt": "2026-12-17T20:26:05.291Z",
+      "updatedAt": "2026-12-17T20:26:05.763Z"
+    },
+    {
+      "id": 234,
+      "portal": "computrabajo",
+      "external_id": "B9D462C9F3A8838061373E686DCF3405",
+      "title": "Analista Funcional Crédito",
+      "company": "CAJA DE COMPENSACIÓN FAMILIAR DE VALLE DEL CAUCA - COMFANDI",
+      "location": "Cali, Valle del Cauca",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 1 hora",
+      "ageHours": 1,
+      "applicantsCount": null,
+      "experience": "3 años de experiencia",
+      "summary": "En Comfandi, Buscamos Analista Funcional Crédito. Perfil requerido: Profesional en Ingeniería de Sistemas o carreras a fines Experiencia: Tener 2 años de experiencia en en manejo de bases de datos, auditoria en sistemas.",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-credito-cali-en-cali-B9D462C9F3A8838061373E686DCF3405",
+      "score": 77,
+      "trackId": "functional_ba",
+      "trackLabel": "Analista Funcional / BA",
+      "trackEmoji": "🎯",
+      "cvHint": "CV Analista de Requerimientos / Funcional",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista funcional",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 175,
+      "createdAt": "2026-12-17T20:26:05.293Z",
+      "updatedAt": "2026-12-17T20:26:08.248Z"
+    },
+    {
+      "id": 235,
+      "portal": "linkedin",
+      "external_id": "4503754363",
+      "title": "Analista de Ciberseguridad",
+      "company": "E-GLOBAL S.A.",
+      "location": "Medellín, Antioquia, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 2 horas",
+      "ageHours": 20.4,
+      "applicantsCount": 24,
+      "experience": null,
+      "summary": "Importante institución del sector educativo requiere Analista de Ciberseguridad, responsable de la administración, monitoreo y fortalecimiento de la seguridad de la infraestructura tecnológica, garantizando la protección de activos de…",
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/analista-de-ciberseguridad-at-e-global-s-a-4503754363",
+      "score": 69,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista de ciberseguridad",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 173,
+      "createdAt": "2026-12-17T20:26:05.295Z",
+      "updatedAt": "2026-12-17T20:26:07.017Z"
     }
   ],
   "applications": [],
@@ -7669,6 +7768,15 @@
       "warnings": [
         "Get on Board error (\"cybersecurity\"): The operation was aborted due to timeout"
       ]
+    },
+    {
+      "id": 14,
+      "startedAt": "2026-12-17T20:25:47.093Z",
+      "finishedAt": "2026-12-17T20:26:13.094Z",
+      "totalScanned": 952,
+      "newSaved": 3,
+      "notified": 12,
+      "warnings": []
     }
   ],
   "kv": {}
