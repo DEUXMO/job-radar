@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 236,
+  "nextJobId": 241,
   "nextAppId": 1,
-  "nextRunId": 15,
+  "nextRunId": 16,
   "jobs": [
     {
       "id": 1,
@@ -1693,11 +1693,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 185,
       "createdAt": "2026-12-10T23:59:17.980Z",
-      "updatedAt": "2026-12-10T23:59:17.980Z"
+      "updatedAt": "2026-12-18T04:46:41.505Z"
     },
     {
       "id": 53,
@@ -4347,11 +4347,11 @@
       "matchedKeywords": [
         "programador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 188,
       "createdAt": "2026-12-12T19:25:31.781Z",
-      "updatedAt": "2026-12-12T19:25:31.781Z"
+      "updatedAt": "2026-12-18T04:46:43.258Z"
     },
     {
       "id": 136,
@@ -5495,11 +5495,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 195,
       "createdAt": "2026-12-14T20:36:46.935Z",
-      "updatedAt": "2026-12-14T20:36:46.935Z"
+      "updatedAt": "2026-12-18T04:46:47.474Z"
     },
     {
       "id": 171,
@@ -6485,11 +6485,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 192,
       "createdAt": "2026-12-16T09:10:39.923Z",
-      "updatedAt": "2026-12-16T09:10:39.923Z"
+      "updatedAt": "2026-12-18T04:46:45.683Z"
     },
     {
       "id": 201,
@@ -6644,11 +6644,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 187,
       "createdAt": "2026-12-16T09:10:39.930Z",
-      "updatedAt": "2026-12-16T09:10:39.930Z"
+      "updatedAt": "2026-12-18T04:46:42.673Z"
     },
     {
       "id": 206,
@@ -6675,11 +6675,11 @@
       "matchedKeywords": [
         "quality assurance"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 194,
       "createdAt": "2026-12-16T09:10:39.934Z",
-      "updatedAt": "2026-12-16T09:10:39.934Z"
+      "updatedAt": "2026-12-18T04:46:46.850Z"
     },
     {
       "id": 207,
@@ -6969,11 +6969,11 @@
         "desarrollador",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 193,
       "createdAt": "2026-12-16T20:55:46.452Z",
-      "updatedAt": "2026-12-16T20:55:46.452Z"
+      "updatedAt": "2026-12-18T04:46:46.268Z"
     },
     {
       "id": 216,
@@ -7129,11 +7129,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 191,
       "createdAt": "2026-12-16T20:55:46.461Z",
-      "updatedAt": "2026-12-16T20:55:46.461Z"
+      "updatedAt": "2026-12-18T04:46:45.066Z"
     },
     {
       "id": 221,
@@ -7260,11 +7260,11 @@
         "ingeniero de sistemas",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 190,
       "createdAt": "2026-12-17T05:20:28.780Z",
-      "updatedAt": "2026-12-17T05:20:28.780Z"
+      "updatedAt": "2026-12-18T04:46:44.486Z"
     },
     {
       "id": 225,
@@ -7622,6 +7622,166 @@
       "telegramMessageId": 173,
       "createdAt": "2026-12-17T20:26:05.295Z",
       "updatedAt": "2026-12-17T20:26:07.017Z"
+    },
+    {
+      "id": 236,
+      "portal": "talent",
+      "external_id": "629358029256858827",
+      "title": "Analista Funcional",
+      "company": "Periferia IT",
+      "location": "Bogotá, Cundinamarca, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 8 horas",
+      "ageHours": 8.2,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Prepárate para vivir una nueva etapa con Periferia IT Group! 🌟Si tienes experiencia como. Trabajarás con más de 1,000 profesionales en una multinacional colombiana líder en el sector TI, con fuert...",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=629358029256858827",
+      "score": 77,
+      "trackId": "functional_ba",
+      "trackLabel": "Analista Funcional / BA",
+      "trackEmoji": "🎯",
+      "cvHint": "CV Analista de Requerimientos / Funcional",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista funcional",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 184,
+      "createdAt": "2026-12-18T04:46:39.888Z",
+      "updatedAt": "2026-12-18T04:46:40.920Z"
+    },
+    {
+      "id": 237,
+      "portal": "talent",
+      "external_id": "650843142477452305",
+      "title": "Desarrollador Backend",
+      "company": "AVISTA COLOMBIA S.A.S",
+      "location": "Bogotá, Bogota D.C., Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "hace 15 horas",
+      "ageHours": 16,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "En Avista buscamos talento tecnológico!Somos una compañía del sector financiero que apuesta por la innovación y la transformación digital.",
+      "aiNote": null,
+      "url": "https://co.talent.com/view?id=650843142477452305",
+      "score": 71,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador backend",
+        "desarrollador",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 189,
+      "createdAt": "2026-12-18T04:46:39.890Z",
+      "updatedAt": "2026-12-18T04:46:43.867Z"
+    },
+    {
+      "id": 238,
+      "portal": "computrabajo",
+      "external_id": "FA0F91FF7C9E5B1F61373E686DCF3405",
+      "title": "Analista De Ciberseguridad",
+      "company": "CENTRO DE EMPLEO Y TALENTO COLSUBSIDIO",
+      "location": "Bogotá, D.C., Bogotá, D.C.",
+      "modality": "Remoto",
+      "salary": "$ 6.358.000,00 (Mensual)",
+      "publishedText": "Hace 7 horas",
+      "ageHours": 7,
+      "applicantsCount": null,
+      "experience": "3 años de experiencia",
+      "summary": "Importante empresa del sector comercio se encuentra en búsqueda de un(a) ANALISTA DE CIBERSEGURIDAD, un profesional con experiencia en protección de infraestructuras tecnológicas, gestión de incidentes y administración de plataformas de…",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-ciberseguridad-en-bogota-dc-FA0F91FF7C9E5B1F61373E686DCF3405",
+      "score": 69,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista de ciberseguridad",
+        "<24h"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-18T04:46:39.892Z",
+      "updatedAt": "2026-12-18T04:46:39.892Z"
+    },
+    {
+      "id": 239,
+      "portal": "himalayas",
+      "external_id": "https://himalayas.app/companies/sezzle/jobs/software-engineer-ii-with-accounting-experience",
+      "title": "Software Engineer II with Accounting Experience",
+      "company": "Sezzle",
+      "location": "Turkey",
+      "modality": "Remoto",
+      "salary": "USD 2,800 - 6,000",
+      "publishedText": "Hace 2 horas",
+      "ageHours": 1.6,
+      "applicantsCount": null,
+      "experience": "3-7 años de experiencia",
+      "summary": "The salary range for this role is $2,800 - $6,000 per month (Gross in USD) About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge…",
+      "aiNote": null,
+      "url": "https://himalayas.app/companies/sezzle/jobs/software-engineer-ii-with-accounting-experience?utm_source=api",
+      "score": 68,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 186,
+      "createdAt": "2026-12-18T04:46:39.918Z",
+      "updatedAt": "2026-12-18T04:46:42.083Z"
+    },
+    {
+      "id": 240,
+      "portal": "linkedin",
+      "external_id": "4502311398",
+      "title": "Information Security Analyst",
+      "company": "Masiv",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 1 día",
+      "ageHours": 28.8,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/information-security-analyst-at-masiv-4502311398",
+      "score": 57,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "security analyst"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-18T04:46:39.920Z",
+      "updatedAt": "2026-12-18T04:46:39.920Z"
     }
   ],
   "applications": [],
@@ -7775,6 +7935,15 @@
       "finishedAt": "2026-12-17T20:26:13.094Z",
       "totalScanned": 952,
       "newSaved": 3,
+      "notified": 12,
+      "warnings": []
+    },
+    {
+      "id": 15,
+      "startedAt": "2026-12-18T04:46:16.783Z",
+      "finishedAt": "2026-12-18T04:46:48.059Z",
+      "totalScanned": 939,
+      "newSaved": 5,
       "notified": 12,
       "warnings": []
     }
