@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 257,
+  "nextJobId": 259,
   "nextAppId": 1,
-  "nextRunId": 19,
+  "nextRunId": 20,
   "jobs": [
     {
       "id": 1,
@@ -883,11 +883,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 244,
       "createdAt": "2026-12-10T11:57:08.499Z",
-      "updatedAt": "2026-12-10T11:57:08.499Z"
+      "updatedAt": "2026-12-19T13:57:28.837Z"
     },
     {
       "id": 28,
@@ -1305,11 +1305,11 @@
         "seguridad de la informacion",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 241,
       "createdAt": "2026-12-10T23:59:17.974Z",
-      "updatedAt": "2026-12-10T23:59:17.974Z"
+      "updatedAt": "2026-12-19T13:57:27.053Z"
     },
     {
       "id": 41,
@@ -2259,11 +2259,11 @@
       "matchedKeywords": [
         "analista de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 245,
       "createdAt": "2026-12-10T23:59:17.991Z",
-      "updatedAt": "2026-12-10T23:59:17.991Z"
+      "updatedAt": "2026-12-19T13:57:29.423Z"
     },
     {
       "id": 71,
@@ -2449,11 +2449,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 237,
       "createdAt": "2026-12-11T05:37:44.604Z",
-      "updatedAt": "2026-12-11T05:37:44.604Z"
+      "updatedAt": "2026-12-19T13:57:24.642Z"
     },
     {
       "id": 77,
@@ -2673,11 +2673,11 @@
       "matchedKeywords": [
         "analista de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 242,
       "createdAt": "2026-12-11T05:37:44.608Z",
-      "updatedAt": "2026-12-11T05:37:44.608Z"
+      "updatedAt": "2026-12-19T13:57:27.656Z"
     },
     {
       "id": 84,
@@ -2735,11 +2735,11 @@
       "matchedKeywords": [
         "analista de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 238,
       "createdAt": "2026-12-11T05:37:44.609Z",
-      "updatedAt": "2026-12-11T05:37:44.609Z"
+      "updatedAt": "2026-12-19T13:57:25.233Z"
     },
     {
       "id": 86,
@@ -2890,11 +2890,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 243,
       "createdAt": "2026-12-11T05:37:44.612Z",
-      "updatedAt": "2026-12-11T05:37:44.612Z"
+      "updatedAt": "2026-12-19T13:57:28.244Z"
     },
     {
       "id": 91,
@@ -3772,11 +3772,11 @@
         "soporte ti",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 247,
       "createdAt": "2026-12-12T01:20:32.271Z",
-      "updatedAt": "2026-12-12T01:20:32.271Z"
+      "updatedAt": "2026-12-19T13:57:30.605Z"
     },
     {
       "id": 118,
@@ -5656,11 +5656,11 @@
         "desarrollador full stack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 246,
       "createdAt": "2026-12-14T20:36:46.947Z",
-      "updatedAt": "2026-12-14T20:36:46.947Z"
+      "updatedAt": "2026-12-19T13:57:30.009Z"
     },
     {
       "id": 176,
@@ -8299,11 +8299,76 @@
       "matchedKeywords": [
         "quality assurance"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 240,
       "createdAt": "2026-12-19T04:38:02.104Z",
-      "updatedAt": "2026-12-19T04:38:02.104Z"
+      "updatedAt": "2026-12-19T13:57:26.407Z"
+    },
+    {
+      "id": 257,
+      "portal": "jobicy",
+      "external_id": "153449",
+      "title": "Software Engineer - Auth",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 11 horas",
+      "ageHours": 11.2,
+      "applicantsCount": null,
+      "experience": "4+ años de experiencia",
+      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search.",
+      "aiNote": null,
+      "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+      "score": 55,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "postgres",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 239,
+      "createdAt": "2026-12-19T13:57:23.591Z",
+      "updatedAt": "2026-12-19T13:57:25.818Z"
+    },
+    {
+      "id": 258,
+      "portal": "elempleo",
+      "external_id": "1886811236",
+      "title": "Programador de máquinas de inyección de plástico - bogotá",
+      "company": "EFICACIA S.A.S",
+      "location": "Bogotá",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 2 días",
+      "ageHours": 48,
+      "applicantsCount": null,
+      "experience": "2 años de experiencia",
+      "summary": "PROGRAMADOR DE MÁQUINAS DE INYECCIÓN DE PLÁSTICO – BOGOTÁ Programador de Máquinas de Inyección de Plástico, encargado de programar, ajustar y poner a punto máquinas inyectoras, realizar montaje y desmontaje de moldes, optimizar los…",
+      "aiNote": null,
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/programador-de-maquinas-de-inyeccion-de-plastico-bogota-1886811236",
+      "score": 77,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "programador",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 236,
+      "createdAt": "2026-12-19T13:57:23.594Z",
+      "updatedAt": "2026-12-19T13:57:24.050Z"
     }
   ],
   "applications": [],
@@ -8492,6 +8557,15 @@
       "startedAt": "2026-12-19T04:37:44.237Z",
       "finishedAt": "2026-12-19T04:38:10.360Z",
       "totalScanned": 930,
+      "newSaved": 2,
+      "notified": 12,
+      "warnings": []
+    },
+    {
+      "id": 19,
+      "startedAt": "2026-12-19T13:57:07.658Z",
+      "finishedAt": "2026-12-19T13:57:31.219Z",
+      "totalScanned": 943,
       "newSaved": 2,
       "notified": 12,
       "warnings": []
