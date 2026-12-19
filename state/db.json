@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 255,
+  "nextJobId": 257,
   "nextAppId": 1,
-  "nextRunId": 18,
+  "nextRunId": 19,
   "jobs": [
     {
       "id": 1,
@@ -2041,11 +2041,11 @@
       "matchedKeywords": [
         "analista funcional"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 228,
       "createdAt": "2026-12-10T23:59:17.987Z",
-      "updatedAt": "2026-12-10T23:59:17.987Z"
+      "updatedAt": "2026-12-19T04:38:06.125Z"
     },
     {
       "id": 64,
@@ -2290,11 +2290,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 230,
       "createdAt": "2026-12-10T23:59:17.992Z",
-      "updatedAt": "2026-12-10T23:59:17.992Z"
+      "updatedAt": "2026-12-19T04:38:07.332Z"
     },
     {
       "id": 72,
@@ -2481,11 +2481,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 232,
       "createdAt": "2026-12-11T05:37:44.605Z",
-      "updatedAt": "2026-12-11T05:37:44.605Z"
+      "updatedAt": "2026-12-19T04:38:08.544Z"
     },
     {
       "id": 78,
@@ -2514,11 +2514,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 229,
       "createdAt": "2026-12-11T05:37:44.606Z",
-      "updatedAt": "2026-12-11T05:37:44.606Z"
+      "updatedAt": "2026-12-19T04:38:06.731Z"
     },
     {
       "id": 79,
@@ -2546,11 +2546,11 @@
         "desarrollador",
         "exp≤2a"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 226,
       "createdAt": "2026-12-11T05:37:44.606Z",
-      "updatedAt": "2026-12-11T05:37:44.606Z"
+      "updatedAt": "2026-12-19T04:38:04.868Z"
     },
     {
       "id": 80,
@@ -2704,11 +2704,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 227,
       "createdAt": "2026-12-11T05:37:44.609Z",
-      "updatedAt": "2026-12-11T05:37:44.609Z"
+      "updatedAt": "2026-12-19T04:38:05.516Z"
     },
     {
       "id": 85,
@@ -2766,11 +2766,11 @@
       "matchedKeywords": [
         "backend developer"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 233,
       "createdAt": "2026-12-11T05:37:44.610Z",
-      "updatedAt": "2026-12-11T05:37:44.610Z"
+      "updatedAt": "2026-12-19T04:38:09.146Z"
     },
     {
       "id": 87,
@@ -3834,11 +3834,11 @@
       "matchedKeywords": [
         "automatizacion de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 234,
       "createdAt": "2026-12-12T01:20:32.273Z",
-      "updatedAt": "2026-12-12T01:20:32.273Z"
+      "updatedAt": "2026-12-19T04:38:09.757Z"
     },
     {
       "id": 120,
@@ -4190,11 +4190,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 231,
       "createdAt": "2026-12-12T19:25:31.775Z",
-      "updatedAt": "2026-12-12T19:25:31.775Z"
+      "updatedAt": "2026-12-19T04:38:07.936Z"
     },
     {
       "id": 131,
@@ -6222,11 +6222,11 @@
         "requerimientos",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 225,
       "createdAt": "2026-12-15T19:07:09.691Z",
-      "updatedAt": "2026-12-15T19:07:09.691Z"
+      "updatedAt": "2026-12-19T04:38:04.263Z"
     },
     {
       "id": 193,
@@ -7066,11 +7066,11 @@
         "soporte ti",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 223,
       "createdAt": "2026-12-16T20:55:46.458Z",
-      "updatedAt": "2026-12-16T20:55:46.458Z"
+      "updatedAt": "2026-12-19T04:38:03.008Z"
     },
     {
       "id": 219,
@@ -8242,6 +8242,68 @@
       "telegramMessageId": null,
       "createdAt": "2026-12-18T20:25:21.982Z",
       "updatedAt": "2026-12-18T20:25:21.982Z"
+    },
+    {
+      "id": 255,
+      "portal": "linkedin",
+      "external_id": "4502570265",
+      "title": "Analista QA",
+      "company": "Hitss Colombia",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 7 horas",
+      "ageHours": 28.6,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/analista-qa-at-hitss-colombia-4502570265",
+      "score": 65,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista qa"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 224,
+      "createdAt": "2026-12-19T04:38:02.103Z",
+      "updatedAt": "2026-12-19T04:38:03.657Z"
+    },
+    {
+      "id": 256,
+      "portal": "linkedin",
+      "external_id": "4502756597",
+      "title": "Quality Assurance Analyst",
+      "company": "Melt Studio",
+      "location": "Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 3 días",
+      "ageHours": 100.6,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "En Melt Studio, Somos un equipo dedicado a diseñar, desarrollar, mantener software para Startups de base tecnológica, sean B2C o B2B.",
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/quality-assurance-analyst-at-melt-studio-4502756597",
+      "score": 52,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "quality assurance"
+      ],
+      "status": "new",
+      "note": null,
+      "telegramMessageId": null,
+      "createdAt": "2026-12-19T04:38:02.104Z",
+      "updatedAt": "2026-12-19T04:38:02.104Z"
     }
   ],
   "applications": [],
@@ -8422,6 +8484,15 @@
       "finishedAt": "2026-12-18T20:25:29.625Z",
       "totalScanned": 936,
       "newSaved": 8,
+      "notified": 12,
+      "warnings": []
+    },
+    {
+      "id": 18,
+      "startedAt": "2026-12-19T04:37:44.237Z",
+      "finishedAt": "2026-12-19T04:38:10.360Z",
+      "totalScanned": 930,
+      "newSaved": 2,
       "notified": 12,
       "warnings": []
     }
