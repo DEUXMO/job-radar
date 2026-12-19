@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 261,
+  "nextJobId": 262,
   "nextAppId": 1,
-  "nextRunId": 21,
+  "nextRunId": 22,
   "jobs": [
     {
       "id": 1,
@@ -1370,11 +1370,11 @@
         "automatizacion de pruebas",
         "<24h"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 263,
       "createdAt": "2026-12-10T23:59:17.975Z",
-      "updatedAt": "2026-12-10T23:59:17.975Z"
+      "updatedAt": "2026-12-19T22:52:38.724Z"
     },
     {
       "id": 43,
@@ -2416,11 +2416,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 265,
       "createdAt": "2026-12-10T23:59:17.995Z",
-      "updatedAt": "2026-12-10T23:59:17.995Z"
+      "updatedAt": "2026-12-19T22:52:39.902Z"
     },
     {
       "id": 76,
@@ -2859,11 +2859,11 @@
       "matchedKeywords": [
         "analista de pruebas"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 266,
       "createdAt": "2026-12-11T05:37:44.611Z",
-      "updatedAt": "2026-12-11T05:37:44.611Z"
+      "updatedAt": "2026-12-19T22:52:40.498Z"
     },
     {
       "id": 90,
@@ -3081,11 +3081,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 272,
       "createdAt": "2026-12-11T05:37:44.615Z",
-      "updatedAt": "2026-12-11T05:37:44.615Z"
+      "updatedAt": "2026-12-19T22:52:44.063Z"
     },
     {
       "id": 97,
@@ -3113,11 +3113,11 @@
         "desarrollador de software",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 270,
       "createdAt": "2026-12-11T05:37:44.616Z",
-      "updatedAt": "2026-12-11T05:37:44.616Z"
+      "updatedAt": "2026-12-19T22:52:42.878Z"
     },
     {
       "id": 98,
@@ -3144,11 +3144,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 268,
       "createdAt": "2026-12-11T05:37:44.616Z",
-      "updatedAt": "2026-12-11T05:37:44.616Z"
+      "updatedAt": "2026-12-19T22:52:41.703Z"
     },
     {
       "id": 99,
@@ -4222,11 +4222,11 @@
         "desarrollador fullstack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 273,
       "createdAt": "2026-12-12T19:25:31.776Z",
-      "updatedAt": "2026-12-12T19:25:31.776Z"
+      "updatedAt": "2026-12-19T22:52:44.672Z"
     },
     {
       "id": 132,
@@ -4253,11 +4253,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 271,
       "createdAt": "2026-12-12T19:25:31.777Z",
-      "updatedAt": "2026-12-12T19:25:31.777Z"
+      "updatedAt": "2026-12-19T22:52:43.472Z"
     },
     {
       "id": 133,
@@ -4475,11 +4475,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 269,
       "createdAt": "2026-12-13T08:27:10.471Z",
-      "updatedAt": "2026-12-13T08:27:10.471Z"
+      "updatedAt": "2026-12-19T22:52:42.292Z"
     },
     {
       "id": 140,
@@ -8237,11 +8237,11 @@
         "desarrollador fullstack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 267,
       "createdAt": "2026-12-18T20:25:21.982Z",
-      "updatedAt": "2026-12-18T20:25:21.982Z"
+      "updatedAt": "2026-12-19T22:52:41.111Z"
     },
     {
       "id": 255,
@@ -8426,11 +8426,42 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 264,
       "createdAt": "2026-12-19T19:38:41.506Z",
-      "updatedAt": "2026-12-19T19:38:41.506Z"
+      "updatedAt": "2026-12-19T22:52:39.313Z"
+    },
+    {
+      "id": 261,
+      "portal": "linkedin",
+      "external_id": "4504168106",
+      "title": "Quality Assurance Specialist",
+      "company": "GraceMark Solutions",
+      "location": "Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 1 día",
+      "ageHours": 46.9,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/quality-assurance-specialist-at-gracemark-solutions-4504168106",
+      "score": 60,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "quality assurance"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 262,
+      "createdAt": "2026-12-19T22:52:37.631Z",
+      "updatedAt": "2026-12-19T22:52:38.134Z"
     }
   ],
   "applications": [],
@@ -8642,6 +8673,15 @@
       "warnings": [
         "LinkedIn límite temporal (429) en \"Ciberseguridad Junior\""
       ]
+    },
+    {
+      "id": 21,
+      "startedAt": "2026-12-19T22:52:20.012Z",
+      "finishedAt": "2026-12-19T22:52:45.268Z",
+      "totalScanned": 944,
+      "newSaved": 1,
+      "notified": 12,
+      "warnings": []
     }
   ],
   "kv": {}
