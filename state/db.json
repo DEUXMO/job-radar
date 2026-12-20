@@ -2,7 +2,7 @@
   "version": 1,
   "nextJobId": 267,
   "nextAppId": 1,
-  "nextRunId": 25,
+  "nextRunId": 26,
   "jobs": [
     {
       "id": 1,
@@ -8865,6 +8865,15 @@
       "totalScanned": 919,
       "newSaved": 3,
       "notified": 3,
+      "warnings": []
+    },
+    {
+      "id": 25,
+      "startedAt": "2026-12-20T23:13:30.125Z",
+      "finishedAt": "2026-12-20T23:13:47.280Z",
+      "totalScanned": 929,
+      "newSaved": 0,
+      "notified": 0,
       "warnings": []
     }
   ],
