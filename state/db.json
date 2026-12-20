@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 262,
+  "nextJobId": 264,
   "nextAppId": 1,
-  "nextRunId": 22,
+  "nextRunId": 23,
   "jobs": [
     {
       "id": 1,
@@ -1010,11 +1010,11 @@
       "matchedKeywords": [
         "business analyst"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 282,
       "createdAt": "2026-12-10T11:57:08.501Z",
-      "updatedAt": "2026-12-10T11:57:08.501Z"
+      "updatedAt": "2026-12-20T04:27:24.467Z"
     },
     {
       "id": 32,
@@ -2955,11 +2955,11 @@
         "desarrollador fullstack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 279,
       "createdAt": "2026-12-11T05:37:44.613Z",
-      "updatedAt": "2026-12-11T05:37:44.613Z"
+      "updatedAt": "2026-12-20T04:27:22.623Z"
     },
     {
       "id": 93,
@@ -2987,11 +2987,11 @@
         "desarrollador full stack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 277,
       "createdAt": "2026-12-11T05:37:44.613Z",
-      "updatedAt": "2026-12-11T05:37:44.613Z"
+      "updatedAt": "2026-12-20T04:27:21.228Z"
     },
     {
       "id": 94,
@@ -3050,11 +3050,11 @@
         "desarrollador fullstack",
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 276,
       "createdAt": "2026-12-11T05:37:44.615Z",
-      "updatedAt": "2026-12-11T05:37:44.615Z"
+      "updatedAt": "2026-12-20T04:27:20.609Z"
     },
     {
       "id": 96,
@@ -3175,11 +3175,11 @@
       "matchedKeywords": [
         "analista ciberseguridad"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 281,
       "createdAt": "2026-12-11T05:37:44.617Z",
-      "updatedAt": "2026-12-11T05:37:44.617Z"
+      "updatedAt": "2026-12-20T04:27:23.847Z"
     },
     {
       "id": 100,
@@ -3206,11 +3206,11 @@
       "matchedKeywords": [
         "analista de ciberseguridad"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 280,
       "createdAt": "2026-12-11T05:37:44.617Z",
-      "updatedAt": "2026-12-11T05:37:44.617Z"
+      "updatedAt": "2026-12-20T04:27:23.236Z"
     },
     {
       "id": 101,
@@ -3237,11 +3237,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 283,
       "createdAt": "2026-12-11T05:37:44.618Z",
-      "updatedAt": "2026-12-11T05:37:44.618Z"
+      "updatedAt": "2026-12-20T04:27:25.080Z"
     },
     {
       "id": 102,
@@ -3303,11 +3303,11 @@
         "analista de requerimientos",
         "requerimientos"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 285,
       "createdAt": "2026-12-11T05:37:44.619Z",
-      "updatedAt": "2026-12-11T05:37:44.619Z"
+      "updatedAt": "2026-12-20T04:27:26.310Z"
     },
     {
       "id": 104,
@@ -3334,11 +3334,11 @@
       "matchedKeywords": [
         "desarrollador"
       ],
-      "status": "new",
+      "status": "notified",
       "note": null,
-      "telegramMessageId": null,
+      "telegramMessageId": 284,
       "createdAt": "2026-12-11T05:37:44.620Z",
-      "updatedAt": "2026-12-11T05:37:44.620Z"
+      "updatedAt": "2026-12-20T04:27:25.693Z"
     },
     {
       "id": 105,
@@ -8462,6 +8462,70 @@
       "telegramMessageId": 262,
       "createdAt": "2026-12-19T22:52:37.631Z",
       "updatedAt": "2026-12-19T22:52:38.134Z"
+    },
+    {
+      "id": 262,
+      "portal": "himalayas",
+      "external_id": "https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract",
+      "title": "Software Engineer | Global, Remote - Contract",
+      "company": "Xperteez Technology",
+      "location": "Worldwide",
+      "modality": "Remoto",
+      "salary": "USD 50 - 100",
+      "publishedText": "Hace 2 horas",
+      "ageHours": 2.2,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Role Title: Software Engineer Role Type: Contract (~15 hrs a week) Location: Global, Fullyremote Time per task: 5 hours for trainers and 1.",
+      "aiNote": null,
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api",
+      "score": 68,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 278,
+      "createdAt": "2026-12-20T04:27:19.014Z",
+      "updatedAt": "2026-12-20T04:27:21.900Z"
+    },
+    {
+      "id": 263,
+      "portal": "himalayas",
+      "external_id": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
+      "title": "Full Stack Developer – Agentic AI & Automation",
+      "company": "Hyre",
+      "location": "Argentina, Belize, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, Venezuela",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 2 horas",
+      "ageHours": 2.2,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation.",
+      "aiNote": null,
+      "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
+      "score": 68,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "full stack developer",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 275,
+      "createdAt": "2026-12-20T04:27:19.019Z",
+      "updatedAt": "2026-12-20T04:27:19.903Z"
     }
   ],
   "applications": [],
@@ -8681,6 +8745,15 @@
       "totalScanned": 944,
       "newSaved": 1,
       "notified": 12,
+      "warnings": []
+    },
+    {
+      "id": 22,
+      "startedAt": "2026-12-20T04:26:56.722Z",
+      "finishedAt": "2026-12-20T04:27:26.937Z",
+      "totalScanned": 939,
+      "newSaved": 2,
+      "notified": 11,
       "warnings": []
     }
   ],
