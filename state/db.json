@@ -2,7 +2,7 @@
   "version": 1,
   "nextJobId": 267,
   "nextAppId": 1,
-  "nextRunId": 26,
+  "nextRunId": 27,
   "jobs": [
     {
       "id": 1,
@@ -8875,6 +8875,23 @@
       "newSaved": 0,
       "notified": 0,
       "warnings": []
+    },
+    {
+      "id": 26,
+      "startedAt": "2026-12-21T04:52:46.035Z",
+      "finishedAt": "2026-12-21T04:53:02.323Z",
+      "totalScanned": 897,
+      "newSaved": 0,
+      "notified": 0,
+      "warnings": [
+        "Get on Board HTTP 403 en \"qa\"",
+        "Get on Board HTTP 403 en \"business analyst\"",
+        "Get on Board HTTP 403 en \"analista funcional\"",
+        "Get on Board HTTP 403 en \"laravel\"",
+        "Get on Board HTTP 403 en \"php\"",
+        "Get on Board HTTP 403 en \"backend\"",
+        "Get on Board HTTP 403 en \"cybersecurity\""
+      ]
     }
   ],
   "kv": {}
