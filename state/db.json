@@ -2,7 +2,7 @@
   "version": 1,
   "nextJobId": 307,
   "nextAppId": 1,
-  "nextRunId": 32,
+  "nextRunId": 33,
   "jobs": [
     {
       "id": 1,
@@ -10271,6 +10271,28 @@
       "newSaved": 8,
       "notified": 8,
       "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 32,
+      "startedAt": "2026-12-23T11:17:33.744Z",
+      "finishedAt": "2026-12-23T11:17:53.597Z",
+      "totalScanned": 816,
+      "newSaved": 0,
+      "notified": 0,
+      "warnings": [
+        "Get on Board HTTP 403 en \"qa\"",
+        "Get on Board HTTP 403 en \"business analyst\"",
+        "Get on Board HTTP 403 en \"analista funcional\"",
+        "Get on Board HTTP 403 en \"laravel\"",
+        "Get on Board HTTP 403 en \"php\"",
+        "Get on Board HTTP 403 en \"backend\"",
+        "Get on Board HTTP 403 en \"cybersecurity\"",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
