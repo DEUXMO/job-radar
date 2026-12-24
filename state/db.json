@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 325,
+  "nextJobId": 326,
   "nextAppId": 1,
-  "nextRunId": 35,
+  "nextRunId": 36,
   "jobs": [
     {
       "id": 1,
@@ -10510,6 +10510,37 @@
       "telegramMessageId": 354,
       "createdAt": "2026-12-24T00:04:18.010Z",
       "updatedAt": "2026-12-24T00:04:23.113Z"
+    },
+    {
+      "id": 325,
+      "portal": "magneto",
+      "external_id": "1199388",
+      "title": "Analista TI",
+      "company": "Servicio de Empleo Comfama",
+      "location": "Medellín",
+      "modality": "Presencial / por definir",
+      "salary": "$ 3.000.000 a $ 3.500.000",
+      "publishedText": "",
+      "ageHours": null,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "🔔 Importante: esta vacante es de una empresa aliada y no corresponde a un empleo directo en Comfama.",
+      "aiNote": null,
+      "url": "https://www.magneto365.com/co/empleos/analista-ti-1199388",
+      "score": 57,
+      "trackId": "functional_ba",
+      "trackLabel": "Analista Funcional / BA",
+      "trackEmoji": "🎯",
+      "cvHint": "CV Analista de Requerimientos / Funcional",
+      "languageNote": null,
+      "matchedKeywords": [
+        "analista ti"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 356,
+      "createdAt": "2026-12-24T11:16:43.976Z",
+      "updatedAt": "2026-12-24T11:16:45.075Z"
     }
   ],
   "applications": [],
@@ -10906,6 +10937,28 @@
       "newSaved": 8,
       "notified": 8,
       "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 35,
+      "startedAt": "2026-12-24T11:16:26.954Z",
+      "finishedAt": "2026-12-24T11:16:45.697Z",
+      "totalScanned": 805,
+      "newSaved": 1,
+      "notified": 1,
+      "warnings": [
+        "Get on Board HTTP 403 en \"qa\"",
+        "Get on Board HTTP 403 en \"business analyst\"",
+        "Get on Board HTTP 403 en \"analista funcional\"",
+        "Get on Board HTTP 403 en \"laravel\"",
+        "Get on Board HTTP 403 en \"php\"",
+        "Get on Board HTTP 403 en \"backend\"",
+        "Get on Board HTTP 403 en \"cybersecurity\"",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
