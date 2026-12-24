@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 331,
+  "nextJobId": 333,
   "nextAppId": 1,
-  "nextRunId": 37,
+  "nextRunId": 38,
   "jobs": [
     {
       "id": 1,
@@ -10703,6 +10703,71 @@
       "telegramMessageId": 362,
       "createdAt": "2026-12-24T18:32:15.398Z",
       "updatedAt": "2026-12-24T18:32:19.235Z"
+    },
+    {
+      "id": 331,
+      "portal": "computrabajo",
+      "external_id": "B3AB2642EE9F268161373E686DCF3405",
+      "title": "Desarrollador .Net Angular",
+      "company": "Inter Rapidisimo S.A",
+      "location": "Bogotá, D.C., Bogotá, D.C.",
+      "modality": "Presencial / por definir",
+      "salary": "$ 6.000.000,00 (Mensual)",
+      "publishedText": "Hace 4 horas",
+      "ageHours": 4,
+      "applicantsCount": null,
+      "experience": "2 años de experiencia",
+      "summary": "Conoce más sobre esta oferta En Bogotá estamos buscando un Ingeniero de Desarrollo Senior(.NET + Angular) que nos ayude a transformar la experiencia tecnológica y logística de la compañía, liderando la construcción y evolución de software…",
+      "aiNote": null,
+      "url": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-angular-en-bogota-dc-B3AB2642EE9F268161373E686DCF3405",
+      "score": 89,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador",
+        "<24h",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 364,
+      "createdAt": "2026-12-24T23:59:49.505Z",
+      "updatedAt": "2026-12-24T23:59:50.129Z"
+    },
+    {
+      "id": 332,
+      "portal": "linkedin",
+      "external_id": "4506143453",
+      "title": "Operador/a de Seguridad Informática",
+      "company": "Indra Group",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 17 horas",
+      "ageHours": 24,
+      "applicantsCount": 24,
+      "experience": "2 años de experiencia",
+      "summary": "🚨¡Reclutamiento en curso! Se busca talento para unirse al equipo Indra Group 🚨 Buscamos un/a Operador/a de Seguridad Informática con experiencia en administración y operación de plataformas de ciberseguridad.",
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/operador-a-de-seguridad-inform%C3%A1tica-at-indra-group-4506143453",
+      "score": 75,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "seguridad informatica",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 365,
+      "createdAt": "2026-12-24T23:59:49.508Z",
+      "updatedAt": "2026-12-24T23:59:50.737Z"
     }
   ],
   "applications": [],
@@ -11135,6 +11200,21 @@
       "totalScanned": 820,
       "newSaved": 5,
       "notified": 5,
+      "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 37,
+      "startedAt": "2026-12-24T23:59:32.844Z",
+      "finishedAt": "2026-12-24T23:59:51.369Z",
+      "totalScanned": 828,
+      "newSaved": 2,
+      "notified": 2,
       "warnings": [
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
