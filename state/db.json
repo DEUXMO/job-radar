@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 333,
+  "nextJobId": 334,
   "nextAppId": 1,
-  "nextRunId": 39,
+  "nextRunId": 40,
   "jobs": [
     {
       "id": 1,
@@ -10768,6 +10768,37 @@
       "telegramMessageId": 365,
       "createdAt": "2026-12-24T23:59:49.508Z",
       "updatedAt": "2026-12-24T23:59:50.737Z"
+    },
+    {
+      "id": 333,
+      "portal": "elempleo",
+      "external_id": "1886725817",
+      "title": "Analista programador",
+      "company": "Empresa confidencial",
+      "location": "Bogotá",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 2 días",
+      "ageHours": 48,
+      "applicantsCount": null,
+      "experience": "4 años de experiencia",
+      "summary": "Importante compañía del sector retail requiere ANALISTA PROGRAMADOR, profesional en ingeniería de sistemas, electrónica o afines con experiencia de mas de 4 años diseñando, programado y desarrollando sistemas de información, con…",
+      "aiNote": null,
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-programador-1886725817",
+      "score": 37,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "programador"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 367,
+      "createdAt": "2026-12-25T15:35:35.425Z",
+      "updatedAt": "2026-12-25T15:35:36.340Z"
     }
   ],
   "applications": [],
@@ -11230,6 +11261,21 @@
       "totalScanned": 824,
       "newSaved": 0,
       "notified": 0,
+      "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 39,
+      "startedAt": "2026-12-25T15:35:20.025Z",
+      "finishedAt": "2026-12-25T15:35:36.937Z",
+      "totalScanned": 827,
+      "newSaved": 1,
+      "notified": 1,
       "warnings": [
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
