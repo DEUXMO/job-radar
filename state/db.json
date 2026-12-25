@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 334,
+  "nextJobId": 336,
   "nextAppId": 1,
-  "nextRunId": 40,
+  "nextRunId": 41,
   "jobs": [
     {
       "id": 1,
@@ -10799,6 +10799,71 @@
       "telegramMessageId": 367,
       "createdAt": "2026-12-25T15:35:35.425Z",
       "updatedAt": "2026-12-25T15:35:36.340Z"
+    },
+    {
+      "id": 334,
+      "portal": "himalayas",
+      "external_id": "https://himalayas.app/companies/brazino777/jobs/part-time-qa-tester",
+      "title": "Part Time QA Tester",
+      "company": "Brazino777",
+      "location": "Morocco",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 1 hora",
+      "ageHours": 1.3,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "We are a growing IT company operating in the iGaming industry, developing and managing high-quality gaming platforms across multiple markets.",
+      "aiNote": null,
+      "url": "https://himalayas.app/companies/brazino777/jobs/part-time-qa-tester?utm_source=api",
+      "score": 72,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "tester",
+        "qa tester",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 370,
+      "createdAt": "2026-12-25T21:12:55.152Z",
+      "updatedAt": "2026-12-25T21:12:56.192Z"
+    },
+    {
+      "id": 335,
+      "portal": "linkedin",
+      "external_id": "4472221046",
+      "title": "IA TESTER",
+      "company": "Inetum",
+      "location": "Bogotá, Distrito Capital, Colombia",
+      "modality": "Presencial / por definir",
+      "salary": "",
+      "publishedText": "Hace 4 días",
+      "ageHours": 117.2,
+      "applicantsCount": null,
+      "experience": "1 año de experiencia",
+      "summary": "Descripción de la empresa Inetum es líder europeo en servicios digitales.",
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/ia-tester-at-inetum-4472221046",
+      "score": 75,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "tester",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 369,
+      "createdAt": "2026-12-25T21:12:55.154Z",
+      "updatedAt": "2026-12-25T21:12:55.609Z"
     }
   ],
   "applications": [],
@@ -11277,6 +11342,23 @@
       "newSaved": 1,
       "notified": 1,
       "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 40,
+      "startedAt": "2026-12-25T21:12:21.085Z",
+      "finishedAt": "2026-12-25T21:12:56.774Z",
+      "totalScanned": 793,
+      "newSaved": 2,
+      "notified": 2,
+      "warnings": [
+        "Magneto error (cartagena): The operation was aborted due to timeout",
+        "Magneto error (barranquilla): The operation was aborted due to timeout",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
