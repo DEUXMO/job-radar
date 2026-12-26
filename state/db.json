@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 339,
+  "nextJobId": 340,
   "nextAppId": 1,
-  "nextRunId": 42,
+  "nextRunId": 43,
   "jobs": [
     {
       "id": 1,
@@ -10963,6 +10963,40 @@
       "telegramMessageId": 373,
       "createdAt": "2026-12-26T05:19:04.449Z",
       "updatedAt": "2026-12-26T05:19:05.943Z"
+    },
+    {
+      "id": 339,
+      "portal": "himalayas",
+      "external_id": "https://himalayas.app/companies/nttdata/jobs/desarrollador-backend-java",
+      "title": "Desarrollador Backend Java",
+      "company": "NTT DATA",
+      "location": "Colombia",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 2 horas",
+      "ageHours": 2,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "La organización se encuentra en la búsqueda de un(a) Ingeniero de Sistemas o profesional en carreras afines, con experiencia en el desarrollo de aplicaciones backend utilizando el lenguaje de programación Java, para integrarse al equipo…",
+      "aiNote": null,
+      "url": "https://himalayas.app/companies/nttdata/jobs/desarrollador-backend-java?utm_source=api",
+      "score": 79,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador backend",
+        "desarrollador",
+        "java",
+        "<24h"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 376,
+      "createdAt": "2026-12-26T14:47:18.308Z",
+      "updatedAt": "2026-12-26T14:47:18.988Z"
     }
   ],
   "applications": [],
@@ -11472,6 +11506,21 @@
       "totalScanned": 825,
       "newSaved": 3,
       "notified": 3,
+      "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 42,
+      "startedAt": "2026-12-26T14:46:59.935Z",
+      "finishedAt": "2026-12-26T14:47:19.636Z",
+      "totalScanned": 820,
+      "newSaved": 1,
+      "notified": 1,
       "warnings": [
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
