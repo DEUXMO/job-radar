@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 344,
+  "nextJobId": 346,
   "nextAppId": 1,
-  "nextRunId": 45,
+  "nextRunId": 46,
   "jobs": [
     {
       "id": 1,
@@ -11129,6 +11129,73 @@
       "telegramMessageId": 379,
       "createdAt": "2026-12-26T19:59:55.926Z",
       "updatedAt": "2026-12-26T19:59:57.146Z"
+    },
+    {
+      "id": 344,
+      "portal": "remoteok",
+      "external_id": "1139530",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Worldwide",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 1 día",
+      "ageHours": 29.1,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": "Software is not just vital but a strategic cornerstone of our operations.",
+      "aiNote": null,
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "score": 98,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "software engineer",
+        "postgres",
+        "java",
+        "api",
+        "docker"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 383,
+      "createdAt": "2026-12-27T05:05:12.468Z",
+      "updatedAt": "2026-12-27T05:05:13.368Z"
+    },
+    {
+      "id": 345,
+      "portal": "linkedin",
+      "external_id": "4505944880",
+      "title": "PHP Developer - Remote Work",
+      "company": "INDI Staffing Services",
+      "location": "Colombia",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 3 días",
+      "ageHours": 101.1,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/php-developer-remote-work-at-indi-staffing-services-4505944880",
+      "score": 57,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "php developer",
+        "php"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 384,
+      "createdAt": "2026-12-27T05:05:12.470Z",
+      "updatedAt": "2026-12-27T05:05:13.962Z"
     }
   ],
   "applications": [],
@@ -11683,6 +11750,21 @@
       "totalScanned": 818,
       "newSaved": 0,
       "notified": 0,
+      "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 45,
+      "startedAt": "2026-12-27T05:04:57.429Z",
+      "finishedAt": "2026-12-27T05:05:14.540Z",
+      "totalScanned": 825,
+      "newSaved": 2,
+      "notified": 2,
       "warnings": [
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
