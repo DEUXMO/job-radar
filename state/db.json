@@ -2,7 +2,7 @@
   "version": 1,
   "nextJobId": 361,
   "nextAppId": 1,
-  "nextRunId": 51,
+  "nextRunId": 52,
   "jobs": [
     {
       "id": 1,
@@ -12338,6 +12338,23 @@
       "newSaved": 9,
       "notified": 9,
       "warnings": [
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 51,
+      "startedAt": "2026-12-29T12:10:09.411Z",
+      "finishedAt": "2026-12-29T12:10:34.463Z",
+      "totalScanned": 745,
+      "newSaved": 0,
+      "notified": 0,
+      "warnings": [
+        "Magneto HTTP 504 en bogota",
+        "Magneto HTTP 504 en barranquilla",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
