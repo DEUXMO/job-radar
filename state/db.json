@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 368,
+  "nextJobId": 369,
   "nextAppId": 1,
-  "nextRunId": 53,
+  "nextRunId": 54,
   "jobs": [
     {
       "id": 1,
@@ -11920,6 +11920,37 @@
       "telegramMessageId": 410,
       "createdAt": "2026-12-29T22:05:26.704Z",
       "updatedAt": "2026-12-29T22:05:30.990Z"
+    },
+    {
+      "id": 368,
+      "portal": "linkedin",
+      "external_id": "4505806387",
+      "title": "Cyber Security Analyst - Remote Work",
+      "company": "BairesDev",
+      "location": "Colombia",
+      "modality": "Remoto",
+      "salary": "",
+      "publishedText": "Hace 1 día",
+      "ageHours": 53.7,
+      "applicantsCount": null,
+      "experience": null,
+      "summary": null,
+      "aiNote": null,
+      "url": "https://co.linkedin.com/jobs/view/cyber-security-analyst-remote-work-at-bairesdev-4505806387",
+      "score": 44,
+      "trackId": "cybersecurity",
+      "trackLabel": "Ciberseguridad Jr",
+      "trackEmoji": "🛡️",
+      "cvHint": "CV Ciberseguridad",
+      "languageNote": null,
+      "matchedKeywords": [
+        "security analyst"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 412,
+      "createdAt": "2026-12-30T05:43:45.344Z",
+      "updatedAt": "2026-12-30T05:43:46.269Z"
     }
   ],
   "applications": [],
@@ -12604,6 +12635,21 @@
         "Get on Board HTTP 403 en \"php\"",
         "Get on Board HTTP 403 en \"backend\"",
         "Get on Board HTTP 403 en \"cybersecurity\"",
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 53,
+      "startedAt": "2026-12-30T05:43:28.542Z",
+      "finishedAt": "2026-12-30T05:43:46.851Z",
+      "totalScanned": 779,
+      "newSaved": 1,
+      "notified": 1,
+      "warnings": [
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
