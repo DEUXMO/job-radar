@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 379,
+  "nextJobId": 380,
   "nextAppId": 1,
-  "nextRunId": 56,
+  "nextRunId": 57,
   "jobs": [
     {
       "id": 1,
@@ -12274,6 +12274,37 @@
       "telegramMessageId": 419,
       "createdAt": "2026-12-30T21:55:57.974Z",
       "updatedAt": "2026-12-30T21:55:59.317Z"
+    },
+    {
+      "id": 379,
+      "portal": "magneto",
+      "external_id": "1208727",
+      "title": "Desarrollador móvil (React Native) [Híbrido] - Bogotá",
+      "company": "KIBERNUM S A S",
+      "location": "Bogotá, D.C.",
+      "modality": "Híbrido",
+      "salary": "Salario a convenir",
+      "publishedText": "",
+      "ageHours": null,
+      "applicantsCount": null,
+      "experience": "3 años de experiencia",
+      "summary": "¡Hola! ¿Eres Desarrollador móvil?",
+      "aiNote": null,
+      "url": "https://www.magneto365.com/co/empleos/desarrollador-movil-react-native-hibrido-bogota-1208727",
+      "score": 51,
+      "trackId": "dev",
+      "trackLabel": "Dev Software / Backend",
+      "trackEmoji": "💻",
+      "cvHint": "CV Desarrollador de Software",
+      "languageNote": null,
+      "matchedKeywords": [
+        "desarrollador"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 426,
+      "createdAt": "2026-12-31T05:45:32.818Z",
+      "updatedAt": "2026-12-31T05:45:33.804Z"
     }
   ],
   "applications": [],
@@ -13004,6 +13035,22 @@
       "notified": 7,
       "warnings": [
         "LinkedIn límite temporal (429) en \"Analista QA\"",
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 56,
+      "startedAt": "2026-12-31T05:45:15.222Z",
+      "finishedAt": "2026-12-31T05:45:34.458Z",
+      "totalScanned": 718,
+      "newSaved": 1,
+      "notified": 1,
+      "warnings": [
+        "LinkedIn límite temporal (429) en \"Analista de Requerimientos\"",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
