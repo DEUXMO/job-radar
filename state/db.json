@@ -2,7 +2,7 @@
   "version": 1,
   "nextJobId": 389,
   "nextAppId": 1,
-  "nextRunId": 60,
+  "nextRunId": 61,
   "jobs": [
     {
       "id": 1,
@@ -13384,6 +13384,22 @@
       "notified": 0,
       "warnings": [
         "LinkedIn límite temporal (429) en \"Analista de Requerimientos\"",
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 60,
+      "startedAt": "2027-01-01T22:01:45.551Z",
+      "finishedAt": "2027-01-01T22:02:02.752Z",
+      "totalScanned": 749,
+      "newSaved": 0,
+      "notified": 0,
+      "warnings": [
+        "LinkedIn límite temporal (429) en \"Desarrollador PHP\"",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
