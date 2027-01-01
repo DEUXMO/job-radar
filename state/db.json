@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "nextJobId": 388,
+  "nextJobId": 389,
   "nextAppId": 1,
-  "nextRunId": 58,
+  "nextRunId": 59,
   "jobs": [
     {
       "id": 1,
@@ -12558,6 +12558,38 @@
       "telegramMessageId": 430,
       "createdAt": "2026-12-31T16:10:00.090Z",
       "updatedAt": "2026-12-31T16:10:01.878Z"
+    },
+    {
+      "id": 388,
+      "portal": "elempleo",
+      "external_id": "1886814238",
+      "title": "Qa manual junior",
+      "company": "MANPOWER",
+      "location": "Bogotá",
+      "modality": "Hibrido",
+      "salary": "",
+      "publishedText": "Hace 2 días",
+      "ageHours": 48,
+      "applicantsCount": null,
+      "experience": "1 año de experiencia",
+      "summary": "Analistas QA Manual Junior para participar en proyectos de aseguramiento de calidad de software, realizando pruebas funcionales y no funcionales, identificando incidencias y garantizando el cumplimiento de los requisitos de calidad.",
+      "aiNote": null,
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/qa-manual-junior-1886814238",
+      "score": 91,
+      "trackId": "qa",
+      "trackLabel": "Analista QA / Calidad",
+      "trackEmoji": "🧪",
+      "cvHint": "CV Analista Funcional & QA",
+      "languageNote": null,
+      "matchedKeywords": [
+        "qa manual",
+        "exp≤2a"
+      ],
+      "status": "notified",
+      "note": null,
+      "telegramMessageId": 437,
+      "createdAt": "2027-01-01T01:18:18.610Z",
+      "updatedAt": "2027-01-01T01:18:19.480Z"
     }
   ],
   "applications": [],
@@ -13320,6 +13352,22 @@
       "notified": 8,
       "warnings": [
         "LinkedIn límite temporal (429) en \"Ciberseguridad Junior\"",
+        "Talent.com HTTP 404 en \"analista funcional\"",
+        "Talent.com HTTP 404 en \"analista de requerimientos\"",
+        "Talent.com HTTP 404 en \"analista qa\"",
+        "Talent.com HTTP 404 en \"desarrollador laravel\"",
+        "Talent.com HTTP 404 en \"ciberseguridad\""
+      ]
+    },
+    {
+      "id": 58,
+      "startedAt": "2027-01-01T01:18:02.178Z",
+      "finishedAt": "2027-01-01T01:18:20.150Z",
+      "totalScanned": 726,
+      "newSaved": 1,
+      "notified": 1,
+      "warnings": [
+        "LinkedIn límite temporal (429) en \"Business Analyst TI\"",
         "Talent.com HTTP 404 en \"analista funcional\"",
         "Talent.com HTTP 404 en \"analista de requerimientos\"",
         "Talent.com HTTP 404 en \"analista qa\"",
